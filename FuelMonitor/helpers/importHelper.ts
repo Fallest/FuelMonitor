@@ -1,6 +1,7 @@
 import * as SQLite from 'expo-sqlite';
 import { ImportObject, Inspection, Place, Refuel, Repair, Vehicle } from '@/constants/types';
 import * as fs from 'fs';
+import * as FileSystem from 'expo-file-system';
 import * as csv from 'csv-parser';
 import { Trip } from '../constants/types';
 
@@ -65,8 +66,12 @@ function readJsonImportFile(importFile: string): ImportObject {
 }
 
 export async function createDataBaseTables() {
-  const db = await SQLite.openDatabaseAsync('/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/fuelMonitor.db', );
 
+  const db = await SQLite.openDatabaseAsync('/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/fuelMonitor.db', );
+  FileSystem.downloadAsync(
+    FileSystem.documentDirectory + 'fuelMonitor.db', 
+    FileSystem.documentDirectory + 'fuelMonitor.db'
+  )
   await db.execAsync(`
   PRAGMA journal_mode = WAL;
 
