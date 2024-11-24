@@ -29,7 +29,7 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="trips-main"
+        name="tripsMain"
         options={{
           title: "Trips",
           tabBarIcon: ({ color, focused }) => (
@@ -41,7 +41,7 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="places-main"
+        name="placesMain"
         options={{
           title: "Places",
           tabBarIcon: ({ color, focused }) => (
@@ -53,7 +53,7 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="refuels-main"
+        name="refuelsMain"
         options={{
           title: "Refuels",
           tabBarIcon: ({ color, focused }) =>
@@ -73,7 +73,7 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="vehicles-main"
+        name="vehiclesMain"
         options={{
           title: "Vehicles",
           tabBarIcon: ({ color, focused }) => (
