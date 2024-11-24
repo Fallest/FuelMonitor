@@ -1,5 +1,5 @@
 import * as SQLite from 'expo-sqlite';
-import { ImportObject } from '@/constants/types';
+import { ImportObject, Inspection, Place, Refuel, Repair, Vehicle } from '@/constants/types';
 import * as fs from 'fs';
 import * as csv from 'csv-parser';
 import { Trip } from '../constants/types';
@@ -12,7 +12,7 @@ const csvFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/imp
 const jsonFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/result.json';
 const jsonImportFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/db.json';
 
-function readCsv(csvFile: string) {
+/* function readCsv(csvFile: string) {
   fs.createReadStream(csvFile)
   .pipe(csv.default())
   .on('data', (row) => {
@@ -36,7 +36,7 @@ function readCsv(csvFile: string) {
   .on('end', () => {
     console.log('CSV file has been converted to JSON');
   });
-}
+} */
 
 /**
  * Reads a JSON file and returns the data, formated in an object
@@ -64,12 +64,12 @@ function readJsonImportFile(importFile: string): ImportObject {
   };
 }
 
-async function createDataBaseTables() {
-  const db = await SQLite.openDatabaseAsync('fuelMonitor');
+export async function createDataBaseTables() {
+  const db = await SQLite.openDatabaseAsync('/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/fuelMonitor.db', );
 
   await db.execAsync(`
   PRAGMA journal_mode = WAL;
- 
+
   CREATE TABLE IF NOT EXISTS vehicles (
     licensePlate TEXT PRIMARY KEY NOT NULL,
     model TEXT NOT NULL,
@@ -143,28 +143,100 @@ async function insertImportIntoDB(importObject: ImportObject) {
 
   const db = await SQLite.openDatabaseAsync('fuelMonitor');
 
-  const statement = await db.prepareAsync(
-    'INSERT INTO trips (id, vehicle, from, to, distance, time, date, fuelRemaining, driving, trafficConditions, route, notes, load) VALUES ($id, $vehicle, $from, $to, $distance, $time, $date, $fuelRemaining, $driving, $trafficConditions, $route, $notes, $load)'
-  );
-
-  trips?.forEach((trip: Trip) => {
-    statement.executeAsync({
-      $id: trip.id,
-      $vehicle: trip.vehicle,
-      $from: trip.from.name,
-      $to: trip.to.name,
-      $distance: trip.distance,
-      $time: trip.time,
-      $date: trip.date,
-      $fuelRemaining: trip.fuelRemaining,
-      $driving: trip.driving,
-      $trafficConditions: trip.trafficConditions,
-      $route: trip.route,
-      $notes: trip.notes,
-      $load: trip.load,
-    });
-  })
-
+  trips && await insertTripsIntoDB(db, trips);
+  refuels && await insertRefuelsIntoDB(db, refuels);
+  inspections && await insertInspectionsIntoDB(db, inspections);
+  repairs && await insertRepairsIntoDB(db, repairs);
+  places && await insertPlacesIntoDB(db, places);
+  vehicles && await insertVehiclesIntoDB(db, vehicles);
 }
 
-readJsonImportFile(jsonImportFile);
+async function insertTripsIntoDB(db: SQLite.SQLiteDatabase, trips: Trip[]) {
+  trips?.forEach((trip: Trip) => {
+    db.runAsync(
+      'INSERT INTO trips (id, vehicle, from, to, distance, time, date, fuelRemaining, driving, trafficConditions, route, notes, load) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+      trip.id,
+      trip.vehicle.licensePlate,
+      trip.from.name,
+      trip.to.name,
+      trip.distance,
+      trip.time,
+      trip.date,
+      trip.fuelRemaining,
+      trip.driving,
+      trip.trafficConditions,
+      trip.route || '',
+      trip.notes || '',
+      trip.load || '',
+    );
+  })
+}
+
+async function insertRefuelsIntoDB(db: SQLite.SQLiteDatabase, refuels: Refuel[]) {
+  refuels?.forEach((refuel: Refuel) => {
+    db.runAsync(
+      'INSERT INTO refuels (date, cost, liters, fuelRemaining, totalKmsAtRefuel, vehicle) VALUES (?, ?, ?, ?, ?, ?)',
+      refuel.date,
+      refuel.cost,
+      refuel.liters,
+      refuel.fuelRemaining,
+      refuel.totalKmsAtRefuel,
+      refuel.vehicle.licensePlate,
+    );
+  })
+}
+
+async function insertVehiclesIntoDB(db: SQLite.SQLiteDatabase, vehicles: Vehicle[]) {
+  vehicles?.forEach((vehicle: Vehicle) => {
+    db.runAsync(
+      'INSERT INTO vehicles (licensePlate, model, odometer, type, fuelType, vin) VALUES (?, ?, ?, ?, ?, ?)',
+      vehicle.licensePlate,
+      vehicle.model,
+      vehicle.odometer,
+      vehicle.type,
+      vehicle.fuelType,
+      vehicle.vin || '',
+    );
+  })
+}
+
+async function insertInspectionsIntoDB(db: SQLite.SQLiteDatabase, inspections: Inspection[]) {
+  inspections?.forEach((inspection: Inspection) => {
+    db.runAsync(
+      'INSERT INTO inspections (date, vehicle, notes) VALUES (?, ?, ?)',
+      inspection.date,
+      inspection.vehicle.licensePlate,
+      inspection.notes || '',
+    );
+  })
+}
+
+async function insertRepairsIntoDB(db: SQLite.SQLiteDatabase, repairs: Repair[]) {
+  repairs?.forEach((repair: Repair) => {
+    db.runAsync(
+      'INSERT INTO repairs (date, cost, totalKmsAtRepair, vehicle, notes) VALUES (?, ?, ?, ?, ?)',
+      repair.date,
+      repair.cost,
+      repair.totalKmsAtRepair,
+      repair.vehicle.licensePlate,
+      repair.notes || '',
+    );
+  })
+}
+
+async function insertPlacesIntoDB(db: SQLite.SQLiteDatabase, places: Place[]) {
+  places?.forEach((place: Place) => {
+    db.runAsync(
+      'INSERT INTO places (name, latitude, longitude, zoom) VALUES (?, ?, ?, ?)',
+      place.name,
+      place.latitude || '',
+      place.longitude || '',
+      place.zoom || '',
+    );
+  })
+}
+
+export async function importData() {
+  await createDataBaseTables();
+  await insertImportIntoDB(readJsonImportFile(jsonImportFile));
+}

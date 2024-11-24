@@ -7,7 +7,7 @@ import * as csv from 'csv-parser';
 
 const jsonImportFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/db.json';
 
-function readJsonImportFile(importFile: string) {
+/* function readJsonImportFile(importFile: string) {
   const jsonData = fs.readFileSync(importFile, 'utf8');
   const data = JSON.parse(jsonData);
   
@@ -16,4 +16,4 @@ function readJsonImportFile(importFile: string) {
   return data;
 }
 
-readJsonImportFile(jsonImportFile);
+readJsonImportFile(jsonImportFile); */
