@@ -4,6 +4,8 @@ import { StyleSheet } from "react-native";
 import ParallaxScrollView from "@/components/ParallaxScrollView";
 import { ThemedText } from "@/components/ThemedText";
 import { ThemedView } from "@/components/ThemedView";
+import { SQLiteProvider } from "expo-sqlite";
+import PlaceListElement from "@/components/tripScreen/PlaceListElement";
 
 export default function PlacesMainScreen() {
   return (
@@ -16,6 +18,9 @@ export default function PlacesMainScreen() {
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Places</ThemedText>
       </ThemedView>
+      <SQLiteProvider databaseName="fuelMonitor.db" >
+        <PlaceListElement />
+      </SQLiteProvider>
     </ParallaxScrollView>
   );
 }

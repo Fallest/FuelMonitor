@@ -1,8 +1,8 @@
 {
   "trips": [
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -15,8 +15,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -29,8 +29,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "notes": "",
       "distance": "16.4",
@@ -43,8 +43,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "20.8",
@@ -57,8 +57,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "VAO",
       "notes": "",
       "distance": "23.7",
@@ -71,8 +71,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -85,8 +85,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "notes": "",
       "distance": "17.5",
@@ -99,8 +99,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -113,8 +113,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "8",
@@ -127,8 +127,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "8",
@@ -141,8 +141,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -155,8 +155,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -169,8 +169,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -183,8 +183,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -197,8 +197,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -211,8 +211,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "notes": "",
       "distance": "16.5",
@@ -225,8 +225,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "notes": "",
       "distance": "17.3",
@@ -239,8 +239,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -253,8 +253,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Padres Fran",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Padres Fran",
       "route": "",
       "notes": "",
       "distance": "14.2",
@@ -267,8 +267,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Padres Fran",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Padres Fran",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "17.4",
@@ -281,8 +281,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Cash Fresh",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Cash Fresh",
       "route": "",
       "notes": "",
       "distance": "0.9",
@@ -295,8 +295,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Cash Fresh",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Cash Fresh",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "0.9",
@@ -309,8 +309,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.6",
@@ -323,8 +323,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "19.6",
@@ -337,8 +337,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Cash Fresh",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Cash Fresh",
       "route": "",
       "notes": "",
       "distance": "0.9",
@@ -351,8 +351,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Cash Fresh",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Cash Fresh",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "0.9",
@@ -365,8 +365,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Imprenta",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Imprenta",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -379,8 +379,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Imprenta",
-      "to": "Taller",
+      "tripFrom": "Imprenta",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "1.8",
@@ -393,8 +393,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -407,8 +407,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -421,8 +421,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Emma's",
       "route": "Alamillo",
       "notes": "",
       "distance": "19.6",
@@ -435,8 +435,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7",
@@ -449,8 +449,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7.2",
@@ -463,8 +463,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Pueblos",
       "notes": "",
       "distance": "23",
@@ -477,8 +477,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía + Alamillo",
       "notes": "",
       "distance": "18.9",
@@ -491,8 +491,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Firebull",
+      "tripFrom": "Emma's",
+      "tripTo": "Firebull",
       "route": "",
       "notes": "",
       "distance": "14.9",
@@ -505,8 +505,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Firebull",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Firebull",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "8.6",
@@ -519,8 +519,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -533,8 +533,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "notes": "",
       "distance": "16.4",
@@ -547,8 +547,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "notes": "",
       "distance": "17.3",
@@ -561,8 +561,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -575,8 +575,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -589,8 +589,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "4.5",
@@ -603,8 +603,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -617,8 +617,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía + Torneo",
       "notes": "",
       "distance": "24",
@@ -631,8 +631,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Autovía",
       "notes": "",
       "distance": "22.7",
@@ -645,8 +645,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.6",
@@ -659,8 +659,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "19.5",
@@ -673,8 +673,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -687,8 +687,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -701,8 +701,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.7",
@@ -715,8 +715,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Emma's",
       "route": "Autovía + Torneo",
       "notes": "",
       "distance": "22.5",
@@ -729,8 +729,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7",
@@ -743,8 +743,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "18.6",
@@ -757,8 +757,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -771,8 +771,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -785,8 +785,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -799,8 +799,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "notes": "",
       "distance": "20.4",
@@ -813,8 +813,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "notes": "",
       "distance": "17.4",
@@ -827,8 +827,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -841,8 +841,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -855,8 +855,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "4.5",
@@ -869,8 +869,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Tren (Salteras)",
+      "tripFrom": "Mama's",
+      "tripTo": "Tren (Salteras)",
       "route": "",
       "notes": "",
       "distance": "2",
@@ -883,8 +883,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Salteras)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Salteras)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "9.6",
@@ -897,8 +897,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.73",
@@ -911,8 +911,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "18.9",
@@ -925,8 +925,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "notes": "",
       "distance": "17.7",
@@ -939,8 +939,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -953,8 +953,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mian's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mian's",
       "route": "",
       "notes": "",
       "distance": "8.5",
@@ -967,8 +967,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mian's",
-      "to": "Taller",
+      "tripFrom": "Mian's",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "5.8",
@@ -981,8 +981,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -995,8 +995,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Sakura (Gines)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Sakura (Gines)",
       "route": "",
       "notes": "",
       "distance": "8.5",
@@ -1009,8 +1009,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Sakura (Gines)",
-      "to": "Angelote's",
+      "tripFrom": "Sakura (Gines)",
+      "tripTo": "Angelote's",
       "route": "",
       "notes": "",
       "distance": "5.6",
@@ -1023,8 +1023,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Angelote's",
-      "to": "Emma's",
+      "tripFrom": "Angelote's",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "14.8",
@@ -1037,8 +1037,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Obramat",
+      "tripFrom": "Emma's",
+      "tripTo": "Obramat",
       "route": "",
       "notes": "",
       "distance": "15.5",
@@ -1051,8 +1051,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Obramat",
-      "to": "Taller",
+      "tripFrom": "Obramat",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "12.4",
@@ -1065,8 +1065,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -1079,8 +1079,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.73",
@@ -1093,8 +1093,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "McDonalds (Gines)",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "McDonalds (Gines)",
       "route": "",
       "notes": "",
       "distance": "7.2",
@@ -1107,8 +1107,8 @@
       "vehicle": "01"
     },
     {
-      "from": "McDonalds (Gines)",
-      "to": "Emma's",
+      "tripFrom": "McDonalds (Gines)",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "14",
@@ -1121,8 +1121,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Pueblos",
       "notes": "",
       "distance": "23",
@@ -1135,8 +1135,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1149,8 +1149,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1163,8 +1163,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.7",
@@ -1177,8 +1177,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "notes": "",
       "distance": "17.4",
@@ -1191,8 +1191,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -1205,8 +1205,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.6",
@@ -1219,8 +1219,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -1233,8 +1233,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -1247,8 +1247,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -1261,8 +1261,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -1275,8 +1275,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -1289,8 +1289,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.7",
@@ -1303,8 +1303,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "18.9",
@@ -1317,8 +1317,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Alberto SEYSES",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Alberto SEYSES",
       "route": "",
       "notes": "",
       "distance": "8.9",
@@ -1331,8 +1331,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Alberto SEYSES",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Casa Alberto SEYSES",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "14.8",
@@ -1345,8 +1345,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "4",
@@ -1359,8 +1359,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -1373,8 +1373,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.6",
@@ -1387,8 +1387,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7",
@@ -1401,8 +1401,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "5.8",
@@ -1415,8 +1415,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Model Expert",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Model Expert",
       "route": "",
       "notes": "",
       "distance": "8.5",
@@ -1429,8 +1429,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Model Expert",
-      "to": "Pinbeton",
+      "tripFrom": "Model Expert",
+      "tripTo": "Pinbeton",
       "route": "",
       "notes": "",
       "distance": "3.3",
@@ -1443,8 +1443,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Pinbeton",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Pinbeton",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "14.1",
@@ -1457,8 +1457,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.6",
@@ -1471,8 +1471,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "20.9",
@@ -1485,8 +1485,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -1499,8 +1499,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "2",
@@ -1513,8 +1513,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "2.2",
@@ -1527,8 +1527,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -1541,8 +1541,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -1555,8 +1555,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -1569,8 +1569,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Emma's",
       "route": "Alamillo",
       "notes": "",
       "distance": "19.6",
@@ -1583,8 +1583,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Piemontesa",
+      "tripFrom": "Emma's",
+      "tripTo": "Piemontesa",
       "route": "",
       "notes": "",
       "distance": "8",
@@ -1597,8 +1597,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Piemontesa",
-      "to": "Emma's",
+      "tripFrom": "Piemontesa",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "4.9",
@@ -1611,8 +1611,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Parque Alamillo",
+      "tripFrom": "Emma's",
+      "tripTo": "Parque Alamillo",
       "route": "",
       "notes": "",
       "distance": "2.5",
@@ -1625,8 +1625,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Parque Alamillo",
-      "to": "Emma's",
+      "tripFrom": "Parque Alamillo",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "3.3",
@@ -1639,8 +1639,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Pueblos",
       "notes": "",
       "distance": "23",
@@ -1653,8 +1653,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1667,8 +1667,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1681,8 +1681,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.6",
@@ -1695,8 +1695,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "20.6",
@@ -1709,8 +1709,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1723,8 +1723,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "4.4",
@@ -1737,8 +1737,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Avería",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Avería",
       "route": "",
       "notes": "SE-30 > Mérida",
       "distance": "17.8",
@@ -1751,8 +1751,8 @@
       "vehicle": "01"
     },
     {
-      "from": "PirataMotos",
-      "to": "Casa Will y Fran",
+      "tripFrom": "PirataMotos",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "11.7",
@@ -1765,8 +1765,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -1779,8 +1779,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -1793,8 +1793,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1807,8 +1807,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -1821,8 +1821,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -1835,8 +1835,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "2",
@@ -1849,8 +1849,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -1863,8 +1863,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -1877,8 +1877,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -1891,8 +1891,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "notes": "",
       "distance": "7.3",
@@ -1905,8 +1905,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Taller",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -1919,8 +1919,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -1933,8 +1933,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "Fran",
       "distance": "3.7",
@@ -1947,8 +1947,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "Fran",
       "distance": "3.4",
@@ -1961,8 +1961,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -1975,8 +1975,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Emma's",
       "route": "Alamillo",
       "notes": "",
       "distance": "19.2",
@@ -1989,8 +1989,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Parque Alamillo",
+      "tripFrom": "Emma's",
+      "tripTo": "Parque Alamillo",
       "route": "",
       "notes": "",
       "distance": "2.3",
@@ -2003,8 +2003,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Parque Alamillo",
-      "to": "McDonalds (Torneo)",
+      "tripFrom": "Parque Alamillo",
+      "tripTo": "McDonalds (Torneo)",
       "route": "",
       "notes": "",
       "distance": "5.9",
@@ -2017,8 +2017,8 @@
       "vehicle": "01"
     },
     {
-      "from": "McDonalds (Torneo)",
-      "to": "Emma's",
+      "tripFrom": "McDonalds (Torneo)",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "2.7",
@@ -2031,8 +2031,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Pueblos",
       "notes": "",
       "distance": "22.7",
@@ -2045,8 +2045,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Cash Fresh",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Cash Fresh",
       "route": "",
       "notes": "",
       "distance": "0.8",
@@ -2059,8 +2059,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Cash Fresh",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Cash Fresh",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "0.8",
@@ -2073,8 +2073,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -2087,8 +2087,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -2101,8 +2101,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.7",
@@ -2115,8 +2115,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -2129,8 +2129,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2143,8 +2143,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2157,8 +2157,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -2171,8 +2171,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -2185,8 +2185,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -2199,8 +2199,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -2213,8 +2213,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Isla Mágica",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Isla Mágica",
       "route": "",
       "notes": "",
       "distance": "17.7",
@@ -2227,8 +2227,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Isla Mágica",
-      "to": "Emma's",
+      "tripFrom": "Isla Mágica",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "3.3",
@@ -2241,8 +2241,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Autovía",
       "notes": "",
       "distance": "23.7",
@@ -2255,8 +2255,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -2269,8 +2269,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.1",
@@ -2283,8 +2283,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -2297,8 +2297,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -2311,8 +2311,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2325,8 +2325,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "4.3",
@@ -2339,8 +2339,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.7",
@@ -2353,8 +2353,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2367,8 +2367,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "2",
@@ -2381,8 +2381,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "2.1",
@@ -2395,8 +2395,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -2409,8 +2409,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -2423,8 +2423,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.4",
@@ -2437,8 +2437,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -2451,8 +2451,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2465,8 +2465,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "GLS (Bollullos)",
+      "tripFrom": "Taller",
+      "tripTo": "GLS (Bollullos)",
       "route": "",
       "notes": "Fran",
       "distance": "14.2",
@@ -2479,8 +2479,8 @@
       "vehicle": "01"
     },
     {
-      "from": "GLS (Bollullos)",
-      "to": "Taller",
+      "tripFrom": "GLS (Bollullos)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "Fran",
       "distance": "10.5",
@@ -2493,8 +2493,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "4.3",
@@ -2507,8 +2507,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Taller",
+      "tripFrom": "Mama's",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "4.3",
@@ -2521,8 +2521,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -2535,8 +2535,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -2549,8 +2549,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.3",
@@ -2563,8 +2563,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2577,8 +2577,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.3",
@@ -2591,8 +2591,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -2605,8 +2605,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -2619,8 +2619,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.3",
@@ -2633,8 +2633,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -2647,8 +2647,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -2661,8 +2661,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -2675,8 +2675,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "2.1",
@@ -2689,8 +2689,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -2703,8 +2703,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -2717,8 +2717,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -2731,8 +2731,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía + Alamillo",
       "notes": "",
       "distance": "25",
@@ -2745,8 +2745,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Indefinido",
+      "tripFrom": "Emma's",
+      "tripTo": "Indefinido",
       "route": "",
       "notes": "Al Ta'Kool pero dando vueltas innecesarias",
       "distance": "8",
@@ -2759,8 +2759,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Indefinido",
-      "to": "Emma's",
+      "tripFrom": "Indefinido",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "Del Ta'Kool a casa de Emma",
       "distance": "6.5",
@@ -2773,8 +2773,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Taller",
+      "tripFrom": "Emma's",
+      "tripTo": "Taller",
       "route": "Alamillo",
       "notes": "",
       "distance": "19.1",
@@ -2787,8 +2787,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Obramat",
+      "tripFrom": "Taller",
+      "tripTo": "Obramat",
       "route": "",
       "notes": "",
       "distance": "12.1",
@@ -2801,8 +2801,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Obramat",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Obramat",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "8.7",
@@ -2815,8 +2815,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -2829,8 +2829,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -2843,8 +2843,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -2857,8 +2857,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -2871,8 +2871,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.3",
@@ -2885,8 +2885,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -2899,8 +2899,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Clase Moto",
+      "tripFrom": "Taller",
+      "tripTo": "Clase Moto",
       "route": "",
       "notes": "",
       "distance": "18.2",
@@ -2913,8 +2913,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Clase Moto",
-      "to": "Emma's",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "4",
@@ -2927,8 +2927,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Torre Sevilla",
+      "tripFrom": "Emma's",
+      "tripTo": "Torre Sevilla",
       "route": "",
       "notes": "",
       "distance": "5.5",
@@ -2941,8 +2941,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Torre Sevilla",
-      "to": "Emma's",
+      "tripFrom": "Torre Sevilla",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "5.6",
@@ -2955,8 +2955,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Firebull",
+      "tripFrom": "Emma's",
+      "tripTo": "Firebull",
       "route": "",
       "notes": "",
       "distance": "14",
@@ -2969,8 +2969,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Firebull",
-      "to": "Taller",
+      "tripFrom": "Firebull",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "5",
@@ -2983,8 +2983,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -2997,8 +2997,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.4",
@@ -3011,8 +3011,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -3025,8 +3025,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.6",
@@ -3039,8 +3039,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "2.1",
@@ -3053,8 +3053,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "2.1",
@@ -3067,8 +3067,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -3081,8 +3081,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -3095,8 +3095,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Ambulatorio Salteras",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Ambulatorio Salteras",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -3109,8 +3109,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Ambulatorio Salteras",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Ambulatorio Salteras",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.7",
@@ -3123,8 +3123,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -3137,8 +3137,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -3151,8 +3151,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Ambulatorio Salteras",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Ambulatorio Salteras",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -3165,8 +3165,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Ambulatorio Salteras",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Ambulatorio Salteras",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.7",
@@ -3179,8 +3179,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Ambulatorio Salteras",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Ambulatorio Salteras",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -3193,8 +3193,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Ambulatorio Salteras",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Ambulatorio Salteras",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -3207,8 +3207,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Pueblos",
       "notes": "",
       "distance": "23.2",
@@ -3221,8 +3221,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "6.6",
@@ -3235,8 +3235,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Cash Fresh",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Cash Fresh",
       "route": "",
       "notes": "",
       "distance": "22.9",
@@ -3249,8 +3249,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Cash Fresh",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Cash Fresh",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "0.96",
@@ -3263,8 +3263,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Indefinido",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Indefinido",
       "route": "",
       "notes": "De casa a un atasco en la estación de tren y vuelta",
       "distance": "2.3",
@@ -3277,8 +3277,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "Rodeo pueblos",
       "notes": "De casa a casa de Mamá dando un rodeo",
       "distance": "14.4",
@@ -3291,8 +3291,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Mama's",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -3305,8 +3305,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -3319,8 +3319,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -3333,8 +3333,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.2",
@@ -3347,8 +3347,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -3361,8 +3361,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.5",
@@ -3375,8 +3375,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -3389,8 +3389,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "2.1",
@@ -3403,8 +3403,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -3417,8 +3417,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -3431,8 +3431,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.7",
@@ -3445,8 +3445,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.3",
@@ -3459,8 +3459,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "4.7",
@@ -3473,8 +3473,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mian's",
+      "tripFrom": "Taller",
+      "tripTo": "Mian's",
       "route": "",
       "notes": "",
       "distance": "5.6",
@@ -3487,8 +3487,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mian's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mian's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "8",
@@ -3501,8 +3501,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.5",
@@ -3515,8 +3515,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.3",
@@ -3529,8 +3529,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -3543,8 +3543,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -3557,8 +3557,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -3571,8 +3571,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -3585,8 +3585,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "Comer en casa de mamá",
       "distance": "4.3",
@@ -3599,8 +3599,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Emma's",
+      "tripFrom": "Mama's",
+      "tripTo": "Emma's",
       "route": "Pueblos",
       "notes": "",
       "distance": "15.7",
@@ -3613,8 +3613,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "6.3",
@@ -3627,8 +3627,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "5.9",
@@ -3641,8 +3641,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "22.6",
@@ -3655,8 +3655,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -3669,8 +3669,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "1.5",
@@ -3683,8 +3683,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -3697,8 +3697,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Fabio's",
+      "tripFrom": "Taller",
+      "tripTo": "Fabio's",
       "route": "",
       "notes": "",
       "distance": "1",
@@ -3711,8 +3711,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Fabio's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Fabio's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "4.1",
@@ -3725,8 +3725,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "8.2",
@@ -3739,8 +3739,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -3753,8 +3753,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Juli's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Juli's",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -3767,8 +3767,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Juli's",
-      "to": "Chino Salteras",
+      "tripFrom": "Juli's",
+      "tripTo": "Chino Salteras",
       "route": "",
       "notes": "",
       "distance": "5.2",
@@ -3781,8 +3781,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Chino Salteras",
-      "to": "Parque Furro",
+      "tripFrom": "Chino Salteras",
+      "tripTo": "Parque Furro",
       "route": "",
       "notes": "",
       "distance": "0.64",
@@ -3795,8 +3795,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Parque Furro",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Parque Furro",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -3809,8 +3809,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Mama's",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "0.5",
@@ -3823,8 +3823,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Mama's",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "4",
@@ -3837,8 +3837,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Taller",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "0.4",
@@ -3851,8 +3851,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.5",
@@ -3865,8 +3865,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.5",
@@ -3879,8 +3879,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "19.7",
@@ -3893,8 +3893,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Clase Moto",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Clase Moto",
       "route": "",
       "notes": "",
       "distance": "23.1",
@@ -3907,8 +3907,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Clase Moto",
-      "to": "Mama's",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "15.7",
@@ -3921,8 +3921,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Taller",
+      "tripFrom": "Mama's",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "4.3",
@@ -3935,8 +3935,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -3949,8 +3949,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Pista Examen DGT",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Pista Examen DGT",
       "route": "",
       "notes": "",
       "distance": "34.2",
@@ -3963,8 +3963,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Pista Examen DGT",
-      "to": "Oficina",
+      "tripFrom": "Pista Examen DGT",
+      "tripTo": "Oficina",
       "route": "",
       "notes": "",
       "distance": "12.2",
@@ -3977,8 +3977,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.3",
@@ -3991,8 +3991,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.7",
@@ -4005,8 +4005,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Estudios Mamá",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Estudios Mamá",
       "route": "",
       "notes": "Con lluvia",
       "distance": "10.5",
@@ -4019,8 +4019,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudios Mamá",
-      "to": "Cash Fresh",
+      "tripFrom": "Estudios Mamá",
+      "tripTo": "Cash Fresh",
       "route": "",
       "notes": "",
       "distance": "12.8",
@@ -4033,8 +4033,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Cash Fresh",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Cash Fresh",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "0.99",
@@ -4047,8 +4047,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "Para coger el coche",
       "distance": "8.3",
@@ -4061,8 +4061,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -4075,8 +4075,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "Para recuperar datos de rcharlo",
       "distance": "19.8",
@@ -4089,8 +4089,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "9.1",
@@ -4103,8 +4103,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "22.7",
@@ -4117,8 +4117,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.4",
@@ -4131,8 +4131,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "20.3",
@@ -4145,8 +4145,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -4159,8 +4159,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Puente de los Remedios",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Puente de los Remedios",
       "route": "",
       "notes": "Para llevar el portátil a reparar",
       "distance": "17",
@@ -4173,8 +4173,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Puente de los Remedios",
-      "to": "Taller",
+      "tripFrom": "Puente de los Remedios",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "16.9",
@@ -4187,8 +4187,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "Para hablar",
       "distance": "4.3",
@@ -4201,8 +4201,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -4215,8 +4215,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -4229,8 +4229,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Oficina",
+      "tripFrom": "Taller",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "notes": "",
       "distance": "17",
@@ -4243,8 +4243,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7",
@@ -4257,8 +4257,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "6.4",
@@ -4271,8 +4271,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "UWU",
       "distance": "5.9",
@@ -4285,8 +4285,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "22.5",
@@ -4299,8 +4299,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.73",
@@ -4313,8 +4313,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "18.6",
@@ -4327,8 +4327,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "Para comer y hablar con suegros",
       "distance": "7",
@@ -4341,8 +4341,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Alameda",
+      "tripFrom": "Emma's",
+      "tripTo": "Alameda",
       "route": "",
       "notes": "Para cumple de prima",
       "distance": "3.6",
@@ -4355,8 +4355,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Alameda",
-      "to": "Emma's",
+      "tripFrom": "Alameda",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "6.1",
@@ -4369,8 +4369,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "22.5",
@@ -4383,8 +4383,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "24/7 Olivares",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "24/7 Olivares",
       "route": "",
       "notes": "Quedada con mian",
       "distance": "3.8",
@@ -4397,8 +4397,8 @@
       "vehicle": "01"
     },
     {
-      "from": "24/7 Olivares",
-      "to": "Policía Local Olivares",
+      "tripFrom": "24/7 Olivares",
+      "tripTo": "Policía Local Olivares",
       "route": "",
       "notes": "Quedada con mian",
       "distance": "0.2",
@@ -4411,8 +4411,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Policía Local Olivares",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Policía Local Olivares",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.8",
@@ -4425,8 +4425,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -4439,8 +4439,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -4453,8 +4453,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Firebull",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Firebull",
       "route": "",
       "notes": "Para comer kebab",
       "distance": "8.5",
@@ -4467,8 +4467,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Firebull",
-      "to": "Emma's",
+      "tripFrom": "Firebull",
+      "tripTo": "Emma's",
       "route": "Pueblos",
       "notes": "",
       "distance": "14.7",
@@ -4481,8 +4481,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "22.8",
@@ -4495,8 +4495,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "notes": "",
       "distance": "0.73",
@@ -4509,8 +4509,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.1",
@@ -4523,8 +4523,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Ikea",
+      "tripFrom": "Oficina",
+      "tripTo": "Ikea",
       "route": "Autovía",
       "notes": "",
       "distance": "8.5",
@@ -4537,8 +4537,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Ikea",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Ikea",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "14.2",
@@ -4551,8 +4551,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Casa Guada y Arjona",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Casa Guada y Arjona",
       "route": "",
       "notes": "Para reparar PC",
       "distance": "9.8",
@@ -4565,8 +4565,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Guada y Arjona",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Casa Guada y Arjona",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "9.8",
@@ -4579,8 +4579,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.5",
@@ -4593,8 +4593,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.3",
@@ -4607,8 +4607,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "7.8",
@@ -4621,8 +4621,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Mama's",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "notes": "",
       "distance": "4",
@@ -4635,8 +4635,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.9",
@@ -4649,8 +4649,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "3.7",
@@ -4663,8 +4663,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "Para coger cubos de rubik",
       "distance": "4.5",
@@ -4677,8 +4677,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Oficina",
+      "tripFrom": "Mama's",
+      "tripTo": "Oficina",
       "route": "",
       "notes": "",
       "distance": "12.9",
@@ -4691,8 +4691,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "notes": "",
       "distance": "20.4",
@@ -4705,8 +4705,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.3",
@@ -4719,8 +4719,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7.4",
@@ -4733,8 +4733,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "6.7",
@@ -4747,8 +4747,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "5.9",
@@ -4761,8 +4761,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "notes": "",
       "distance": "22.6",
@@ -4775,8 +4775,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "notes": "",
       "distance": "19.4",
@@ -4789,8 +4789,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Mama's",
+      "tripFrom": "Oficina",
+      "tripTo": "Mama's",
       "route": "",
       "notes": "",
       "distance": "16.7",
@@ -4803,8 +4803,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Mama's",
-      "to": "Firebull",
+      "tripFrom": "Mama's",
+      "tripTo": "Firebull",
       "route": "",
       "notes": "",
       "distance": "1.3",
@@ -4817,8 +4817,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Firebull",
-      "to": "Gasolinera (Salteras)",
+      "tripFrom": "Firebull",
+      "tripTo": "Gasolinera (Salteras)",
       "route": "",
       "notes": "",
       "distance": "0.13",
@@ -4831,8 +4831,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (Salteras)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Salteras)",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "14.4",
@@ -4845,8 +4845,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "PDA - Triana",
       "notes": "",
       "distance": "8.2",
@@ -4859,8 +4859,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Alameda",
+      "tripFrom": "Oficina",
+      "tripTo": "Alameda",
       "route": "",
       "notes": "Para pasaporte",
       "distance": "4.3",
@@ -4873,8 +4873,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Alameda",
-      "to": "Oficina",
+      "tripFrom": "Alameda",
+      "tripTo": "Oficina",
       "route": "",
       "notes": "",
       "distance": "5.5",
@@ -4887,8 +4887,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -4901,8 +4901,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Cartuja",
       "notes": "",
       "distance": "8.8",
@@ -4915,8 +4915,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Cartuja",
       "notes": "",
       "distance": "8.3",
@@ -4929,8 +4929,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "7.9",
@@ -4943,8 +4943,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "6",
@@ -4957,8 +4957,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Supernorte",
       "notes": "Con lluvia",
       "distance": "9.1",
@@ -4971,8 +4971,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Supernorte",
       "notes": "",
       "distance": "8.3",
@@ -4985,8 +4985,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Clase Moto",
+      "tripFrom": "Emma's",
+      "tripTo": "Clase Moto",
       "route": "",
       "notes": "",
       "distance": "3.3",
@@ -4999,8 +4999,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Clase Moto",
-      "to": "Emma's",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "4.3",
@@ -5013,8 +5013,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.7",
@@ -5027,8 +5027,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7.1",
@@ -5041,8 +5041,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Clase Moto",
+      "tripFrom": "Emma's",
+      "tripTo": "Clase Moto",
       "route": "",
       "notes": "",
       "distance": "4.5",
@@ -5055,8 +5055,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Clase Moto",
-      "to": "Oficina",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "5.6",
@@ -5069,8 +5069,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -5083,8 +5083,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7.5",
@@ -5097,8 +5097,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7.2",
@@ -5111,8 +5111,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Gasolinera (San Lazaro)",
+      "tripFrom": "Emma's",
+      "tripTo": "Gasolinera (San Lazaro)",
       "route": "",
       "notes": "",
       "distance": "2.2",
@@ -5125,8 +5125,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "5.4",
@@ -5139,8 +5139,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "6.9",
@@ -5153,8 +5153,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Montana Shop Sevilla",
+      "tripFrom": "Emma's",
+      "tripTo": "Montana Shop Sevilla",
       "route": "",
       "notes": "",
       "distance": "4.7",
@@ -5167,8 +5167,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Montana Shop Sevilla",
-      "to": "Estudio Canto",
+      "tripFrom": "Montana Shop Sevilla",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "Emma no venía por las muelas",
       "distance": "5.1",
@@ -5181,8 +5181,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "5.9",
@@ -5195,8 +5195,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.7",
@@ -5209,8 +5209,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -5223,8 +5223,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Clase Moto",
+      "tripFrom": "Emma's",
+      "tripTo": "Clase Moto",
       "route": "",
       "notes": "3ra clase de circulación",
       "distance": "4.6",
@@ -5237,8 +5237,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Clase Moto",
-      "to": "Emma's",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "4.3",
@@ -5251,8 +5251,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Tren (Santa Justa)",
+      "tripFrom": "Emma's",
+      "tripTo": "Tren (Santa Justa)",
       "route": "",
       "notes": "Para dejar a Emma para darle algo a Alonso",
       "distance": "3.8",
@@ -5265,8 +5265,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Santa Justa)",
-      "to": "Estudio Canto",
+      "tripFrom": "Tren (Santa Justa)",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "2.7",
@@ -5279,8 +5279,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "5.5",
@@ -5293,8 +5293,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "",
       "notes": "",
       "distance": "7.2",
@@ -5307,8 +5307,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "7",
@@ -5321,8 +5321,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Plaza de Armas",
+      "tripFrom": "Emma's",
+      "tripTo": "Plaza de Armas",
       "route": "",
       "notes": "Quedada con Fabio y Mian",
       "distance": "4.6",
@@ -5335,8 +5335,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Plaza de Armas",
-      "to": "Emma's",
+      "tripFrom": "Plaza de Armas",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "4.8",
@@ -5349,8 +5349,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Parque Alamillo",
+      "tripFrom": "Emma's",
+      "tripTo": "Parque Alamillo",
       "route": "",
       "notes": "Cumple guada",
       "distance": "2.4",
@@ -5363,8 +5363,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Parque Alamillo",
-      "to": "Emma's",
+      "tripFrom": "Parque Alamillo",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "3.1",
@@ -5377,8 +5377,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -5391,8 +5391,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -5405,8 +5405,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Gasolinera (San Lazaro)",
+      "tripFrom": "Emma's",
+      "tripTo": "Gasolinera (San Lazaro)",
       "route": "",
       "notes": "",
       "distance": "1.7",
@@ -5419,8 +5419,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "notes": "",
       "distance": "13.8",
@@ -5433,8 +5433,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Tren (Santa Justa)",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Tren (Santa Justa)",
       "route": "",
       "notes": "",
       "distance": "18.2",
@@ -5447,8 +5447,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Tren (Santa Justa)",
-      "to": "Chino Pino Montano",
+      "tripFrom": "Tren (Santa Justa)",
+      "tripTo": "Chino Pino Montano",
       "route": "",
       "notes": "",
       "distance": "5.8",
@@ -5461,8 +5461,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Chino Pino Montano",
-      "to": "Emma's",
+      "tripFrom": "Chino Pino Montano",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "1.4",
@@ -5475,8 +5475,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.8",
@@ -5489,8 +5489,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7",
@@ -5503,8 +5503,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Plaza de Armas",
+      "tripFrom": "Emma's",
+      "tripTo": "Plaza de Armas",
       "route": "",
       "notes": "Para gala de canto",
       "distance": "4.6",
@@ -5517,8 +5517,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Plaza de Armas",
-      "to": "Emma's",
+      "tripFrom": "Plaza de Armas",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "4.8",
@@ -5531,8 +5531,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "6.9",
@@ -5545,8 +5545,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7",
@@ -5559,8 +5559,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Taller",
+      "tripFrom": "Emma's",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "19.2",
@@ -5573,8 +5573,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Emma's",
+      "tripFrom": "Taller",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "19.8",
@@ -5587,8 +5587,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "6.6",
@@ -5601,8 +5601,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "5.9",
@@ -5615,8 +5615,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Gasolinera (San Lazaro)",
+      "tripFrom": "Emma's",
+      "tripTo": "Gasolinera (San Lazaro)",
       "route": "",
       "notes": "",
       "distance": "1.7",
@@ -5629,8 +5629,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Oficina",
       "route": "",
       "notes": "",
       "distance": "5.5",
@@ -5643,8 +5643,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Gasolinera (San Lazaro)",
+      "tripFrom": "Oficina",
+      "tripTo": "Gasolinera (San Lazaro)",
       "route": "",
       "notes": "",
       "distance": "5.8",
@@ -5657,8 +5657,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "2",
@@ -5671,8 +5671,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "notes": "",
       "distance": "6.6",
@@ -5685,8 +5685,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Harakiri Tattoo studio",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Harakiri Tattoo studio",
       "route": "",
       "notes": "",
       "distance": "4.8",
@@ -5699,8 +5699,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Harakiri Tattoo studio",
-      "to": "Emma's",
+      "tripFrom": "Harakiri Tattoo studio",
+      "tripTo": "Emma's",
       "route": "",
       "notes": "",
       "distance": "1",
@@ -5713,8 +5713,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "PirataMotos",
+      "tripFrom": "Emma's",
+      "tripTo": "PirataMotos",
       "route": "",
       "notes": "",
       "distance": "15.3",
@@ -5727,8 +5727,8 @@
       "vehicle": "01"
     },
     {
-      "from": "PirataMotos",
-      "to": "Taller",
+      "tripFrom": "PirataMotos",
+      "tripTo": "Taller",
       "route": "",
       "notes": "",
       "distance": "15.3",
@@ -5741,8 +5741,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "notes": "",
       "distance": "3.4",
@@ -5755,8 +5755,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía",
       "notes": "",
       "distance": "25.1",
@@ -5769,8 +5769,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "notes": "",
       "distance": "7.2",
@@ -5783,8 +5783,8 @@
       "vehicle": "01"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "notes": "Último viaje con la moto (vendida el domingo siguiente)",
       "distance": "7.3",
@@ -5799,8 +5799,8 @@
   ],
   "stats": [
     {
-      "from": "Taller",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Taller",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "3.49",
       "timesTraveled": "35",
@@ -5809,8 +5809,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "distance": "3.88",
       "timesTraveled": "6",
@@ -5819,8 +5819,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "distance": "16.4",
       "timesTraveled": "3",
@@ -5829,8 +5829,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "distance": "20.8",
       "timesTraveled": "3",
@@ -5839,8 +5839,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "VAO",
       "distance": "23.7",
       "timesTraveled": "1",
@@ -5849,8 +5849,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "distance": "6.96",
       "timesTraveled": "10",
@@ -5859,8 +5859,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "Pueblos",
       "distance": "17.4",
       "timesTraveled": "6",
@@ -5869,8 +5869,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "",
       "distance": "8.02",
       "timesTraveled": "6",
@@ -5879,8 +5879,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mama's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mama's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "7.85",
       "timesTraveled": "8",
@@ -5889,8 +5889,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Taller",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Taller",
       "route": "",
       "distance": "3.72",
       "timesTraveled": "34",
@@ -5899,8 +5899,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Padres Fran",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Padres Fran",
       "route": "",
       "distance": "14.2",
       "timesTraveled": "1",
@@ -5909,8 +5909,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Padres Fran",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Padres Fran",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "17.4",
       "timesTraveled": "1",
@@ -5919,8 +5919,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Cash Fresh",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Cash Fresh",
       "route": "",
       "distance": "0.867",
       "timesTraveled": "3",
@@ -5929,8 +5929,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Cash Fresh",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Cash Fresh",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "0.88",
       "timesTraveled": "5",
@@ -5939,8 +5939,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "distance": "19.5",
       "timesTraveled": "25",
@@ -5949,8 +5949,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "distance": "20.1",
       "timesTraveled": "19",
@@ -5959,8 +5959,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Imprenta",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Imprenta",
       "route": "",
       "distance": "3.9",
       "timesTraveled": "1",
@@ -5969,8 +5969,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Imprenta",
-      "to": "Taller",
+      "tripFrom": "Imprenta",
+      "tripTo": "Taller",
       "route": "",
       "distance": "1.8",
       "timesTraveled": "1",
@@ -5979,8 +5979,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Emma's",
       "route": "Alamillo",
       "distance": "19.5",
       "timesTraveled": "3",
@@ -5989,8 +5989,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Paseo Colón",
       "distance": "7.19",
       "timesTraveled": "15",
@@ -5999,8 +5999,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Pueblos",
       "distance": "22.9",
       "timesTraveled": "4",
@@ -6009,8 +6009,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía + Alamillo",
       "distance": "21.9",
       "timesTraveled": "2",
@@ -6019,8 +6019,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Emma's",
-      "to": "Firebull",
+      "tripFrom": "Emma's",
+      "tripTo": "Firebull",
       "route": "",
       "distance": "14.4",
       "timesTraveled": "2",
@@ -6029,8 +6029,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Firebull",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Firebull",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "8.6",
       "timesTraveled": "1",
@@ -6039,8 +6039,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Mama's",
+      "tripFrom": "Taller",
+      "tripTo": "Mama's",
       "route": "",
       "distance": "4.39",
       "timesTraveled": "7",
@@ -6049,8 +6049,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía + Torneo",
       "distance": "24",
       "timesTraveled": "1",
@@ -6059,8 +6059,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Alamillo + Autovía",
       "distance": "23.2",
       "timesTraveled": "2",
@@ -6069,8 +6069,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "distance": "0.7",
       "timesTraveled": "7",
@@ -6079,8 +6079,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Emma's",
       "route": "Autovía + Torneo",
       "distance": "22.5",
       "timesTraveled": "1",
@@ -6089,8 +6089,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Oficina",
-      "to": "Taller",
+      "tripFrom": "Oficina",
+      "tripTo": "Taller",
       "route": "",
       "distance": "18.6",
       "timesTraveled": "1",
@@ -6099,8 +6099,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Oficina",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "distance": "20.4",
       "timesTraveled": "1",
@@ -6109,8 +6109,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Mama's",
-      "to": "Tren (Salteras)",
+      "tripFrom": "Mama's",
+      "tripTo": "Tren (Salteras)",
       "route": "",
       "distance": "2",
       "timesTraveled": "1",
@@ -6119,8 +6119,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Tren (Salteras)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Salteras)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "9.6",
       "timesTraveled": "1",
@@ -6129,8 +6129,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Oficina",
       "route": "Autovía",
       "distance": "18.9",
       "timesTraveled": "4",
@@ -6139,8 +6139,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mian's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mian's",
       "route": "",
       "distance": "8.5",
       "timesTraveled": "1",
@@ -6149,8 +6149,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mian's",
-      "to": "Taller",
+      "tripFrom": "Mian's",
+      "tripTo": "Taller",
       "route": "",
       "distance": "5.8",
       "timesTraveled": "1",
@@ -6159,8 +6159,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Sakura (Gines)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Sakura (Gines)",
       "route": "",
       "distance": "8.5",
       "timesTraveled": "1",
@@ -6169,8 +6169,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Sakura (Gines)",
-      "to": "Angelote's",
+      "tripFrom": "Sakura (Gines)",
+      "tripTo": "Angelote's",
       "route": "",
       "distance": "5.6",
       "timesTraveled": "1",
@@ -6179,8 +6179,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Angelote's",
-      "to": "Emma's",
+      "tripFrom": "Angelote's",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "14.8",
       "timesTraveled": "1",
@@ -6189,8 +6189,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Obramat",
+      "tripFrom": "Emma's",
+      "tripTo": "Obramat",
       "route": "",
       "distance": "15.5",
       "timesTraveled": "1",
@@ -6199,8 +6199,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Obramat",
-      "to": "Taller",
+      "tripFrom": "Obramat",
+      "tripTo": "Taller",
       "route": "",
       "distance": "12.4",
       "timesTraveled": "1",
@@ -6209,8 +6209,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "McDonalds (Gines)",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "McDonalds (Gines)",
       "route": "",
       "distance": "7.2",
       "timesTraveled": "1",
@@ -6219,8 +6219,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "McDonalds (Gines)",
-      "to": "Emma's",
+      "tripFrom": "McDonalds (Gines)",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "14",
       "timesTraveled": "1",
@@ -6229,8 +6229,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "distance": "1.52",
       "timesTraveled": "6",
@@ -6239,8 +6239,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "1.95",
       "timesTraveled": "4",
@@ -6249,8 +6249,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Alberto SEYSES",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Alberto SEYSES",
       "route": "",
       "distance": "8.9",
       "timesTraveled": "1",
@@ -6259,8 +6259,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Casa Alberto SEYSES",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Casa Alberto SEYSES",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "14.8",
       "timesTraveled": "1",
@@ -6269,8 +6269,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Emma's",
-      "to": "Estudio Canto",
+      "tripFrom": "Emma's",
+      "tripTo": "Estudio Canto",
       "route": "",
       "distance": "6.61",
       "timesTraveled": "8",
@@ -6279,8 +6279,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Model Expert",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Model Expert",
       "route": "",
       "distance": "8.5",
       "timesTraveled": "1",
@@ -6289,8 +6289,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Model Expert",
-      "to": "Pinbeton",
+      "tripFrom": "Model Expert",
+      "tripTo": "Pinbeton",
       "route": "",
       "distance": "3.3",
       "timesTraveled": "1",
@@ -6299,8 +6299,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Pinbeton",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Pinbeton",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "14.1",
       "timesTraveled": "1",
@@ -6309,8 +6309,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Tren (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Tren (Villanueva)",
       "route": "",
       "distance": "1.95",
       "timesTraveled": "4",
@@ -6319,8 +6319,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Tren (Villanueva)",
-      "to": "Taller",
+      "tripFrom": "Tren (Villanueva)",
+      "tripTo": "Taller",
       "route": "",
       "distance": "2.1",
       "timesTraveled": "6",
@@ -6329,8 +6329,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "distance": "0.471",
       "timesTraveled": "7",
@@ -6339,8 +6339,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Piemontesa",
+      "tripFrom": "Emma's",
+      "tripTo": "Piemontesa",
       "route": "",
       "distance": "8",
       "timesTraveled": "1",
@@ -6349,8 +6349,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Piemontesa",
-      "to": "Emma's",
+      "tripFrom": "Piemontesa",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "4.9",
       "timesTraveled": "1",
@@ -6359,8 +6359,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Parque Alamillo",
+      "tripFrom": "Emma's",
+      "tripTo": "Parque Alamillo",
       "route": "",
       "distance": "2.4",
       "timesTraveled": "3",
@@ -6369,8 +6369,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Parque Alamillo",
-      "to": "Emma's",
+      "tripFrom": "Parque Alamillo",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "3.2",
       "timesTraveled": "2",
@@ -6379,8 +6379,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Gasolinera (Villanueva)",
+      "tripFrom": "Taller",
+      "tripTo": "Gasolinera (Villanueva)",
       "route": "",
       "distance": "4.4",
       "timesTraveled": "1",
@@ -6389,8 +6389,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Avería",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Avería",
       "route": "",
       "distance": "17.8",
       "timesTraveled": "1",
@@ -6399,8 +6399,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "PirataMotos",
-      "to": "Casa Will y Fran",
+      "tripFrom": "PirataMotos",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "11.7",
       "timesTraveled": "1",
@@ -6409,8 +6409,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "distance": "7.6",
       "timesTraveled": "2",
@@ -6419,8 +6419,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Taller",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Taller",
       "route": "",
       "distance": "3.8",
       "timesTraveled": "1",
@@ -6429,8 +6429,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Parque Alamillo",
-      "to": "McDonalds (Torneo)",
+      "tripFrom": "Parque Alamillo",
+      "tripTo": "McDonalds (Torneo)",
       "route": "",
       "distance": "5.9",
       "timesTraveled": "1",
@@ -6439,8 +6439,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "McDonalds (Torneo)",
-      "to": "Emma's",
+      "tripFrom": "McDonalds (Torneo)",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "2.7",
       "timesTraveled": "1",
@@ -6449,8 +6449,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Isla Mágica",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Isla Mágica",
       "route": "",
       "distance": "17.7",
       "timesTraveled": "1",
@@ -6459,8 +6459,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Isla Mágica",
-      "to": "Emma's",
+      "tripFrom": "Isla Mágica",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "3.3",
       "timesTraveled": "1",
@@ -6469,8 +6469,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "3.86",
       "timesTraveled": "7",
@@ -6479,8 +6479,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "GLS (Bollullos)",
+      "tripFrom": "Taller",
+      "tripTo": "GLS (Bollullos)",
       "route": "",
       "distance": "14.2",
       "timesTraveled": "1",
@@ -6489,8 +6489,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "GLS (Bollullos)",
-      "to": "Taller",
+      "tripFrom": "GLS (Bollullos)",
+      "tripTo": "Taller",
       "route": "",
       "distance": "10.5",
       "timesTraveled": "1",
@@ -6499,8 +6499,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mama's",
-      "to": "Taller",
+      "tripFrom": "Mama's",
+      "tripTo": "Taller",
       "route": "",
       "distance": "4.3",
       "timesTraveled": "2",
@@ -6509,8 +6509,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Indefinido",
+      "tripFrom": "Emma's",
+      "tripTo": "Indefinido",
       "route": "",
       "distance": "8",
       "timesTraveled": "1",
@@ -6519,8 +6519,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Indefinido",
-      "to": "Emma's",
+      "tripFrom": "Indefinido",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "6.5",
       "timesTraveled": "1",
@@ -6529,8 +6529,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Taller",
+      "tripFrom": "Emma's",
+      "tripTo": "Taller",
       "route": "Alamillo",
       "distance": "19.1",
       "timesTraveled": "1",
@@ -6539,8 +6539,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Obramat",
+      "tripFrom": "Taller",
+      "tripTo": "Obramat",
       "route": "",
       "distance": "12.1",
       "timesTraveled": "1",
@@ -6549,8 +6549,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Obramat",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Obramat",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "8.7",
       "timesTraveled": "1",
@@ -6559,8 +6559,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Clase Moto",
+      "tripFrom": "Taller",
+      "tripTo": "Clase Moto",
       "route": "",
       "distance": "18.2",
       "timesTraveled": "1",
@@ -6569,8 +6569,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Clase Moto",
-      "to": "Emma's",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "4.2",
       "timesTraveled": "3",
@@ -6579,8 +6579,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Torre Sevilla",
+      "tripFrom": "Emma's",
+      "tripTo": "Torre Sevilla",
       "route": "",
       "distance": "5.5",
       "timesTraveled": "1",
@@ -6589,8 +6589,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Torre Sevilla",
-      "to": "Emma's",
+      "tripFrom": "Torre Sevilla",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "5.6",
       "timesTraveled": "1",
@@ -6599,8 +6599,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Firebull",
-      "to": "Taller",
+      "tripFrom": "Firebull",
+      "tripTo": "Taller",
       "route": "",
       "distance": "5",
       "timesTraveled": "1",
@@ -6609,8 +6609,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Ambulatorio Salteras",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Ambulatorio Salteras",
       "route": "",
       "distance": "7.83",
       "timesTraveled": "3",
@@ -6619,8 +6619,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Ambulatorio Salteras",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Ambulatorio Salteras",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "7.73",
       "timesTraveled": "3",
@@ -6629,8 +6629,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Pueblos",
       "distance": "23.2",
       "timesTraveled": "1",
@@ -6639,8 +6639,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Cash Fresh",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Cash Fresh",
       "route": "",
       "distance": "22.9",
       "timesTraveled": "1",
@@ -6649,8 +6649,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Indefinido",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Indefinido",
       "route": "",
       "distance": "2.3",
       "timesTraveled": "1",
@@ -6659,8 +6659,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Mama's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Mama's",
       "route": "Rodeo pueblos",
       "distance": "14.4",
       "timesTraveled": "1",
@@ -6669,8 +6669,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Mama's",
-      "to": "Gasolinera (Olivares)",
+      "tripFrom": "Mama's",
+      "tripTo": "Gasolinera (Olivares)",
       "route": "",
       "distance": "3.93",
       "timesTraveled": "3",
@@ -6679,8 +6679,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "7.5",
       "timesTraveled": "1",
@@ -6689,8 +6689,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Mian's",
+      "tripFrom": "Taller",
+      "tripTo": "Mian's",
       "route": "",
       "distance": "5.6",
       "timesTraveled": "1",
@@ -6699,8 +6699,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mian's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Mian's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "8",
       "timesTraveled": "1",
@@ -6709,8 +6709,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mama's",
-      "to": "Emma's",
+      "tripFrom": "Mama's",
+      "tripTo": "Emma's",
       "route": "Pueblos",
       "distance": "15.7",
       "timesTraveled": "1",
@@ -6719,8 +6719,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Emma's",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "5.86",
       "timesTraveled": "7",
@@ -6729,8 +6729,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Emma's",
+      "tripTo": "Casa Will y Fran",
       "route": "Pueblos",
       "distance": "22.6",
       "timesTraveled": "6",
@@ -6739,8 +6739,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Fabio's",
+      "tripFrom": "Taller",
+      "tripTo": "Fabio's",
       "route": "",
       "distance": "1",
       "timesTraveled": "1",
@@ -6749,8 +6749,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Fabio's",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Fabio's",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "4.1",
       "timesTraveled": "1",
@@ -6759,8 +6759,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Juli's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Juli's",
       "route": "",
       "distance": "3.8",
       "timesTraveled": "1",
@@ -6769,8 +6769,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Juli's",
-      "to": "Chino Salteras",
+      "tripFrom": "Juli's",
+      "tripTo": "Chino Salteras",
       "route": "",
       "distance": "5.2",
       "timesTraveled": "1",
@@ -6779,8 +6779,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Chino Salteras",
-      "to": "Parque Furro",
+      "tripFrom": "Chino Salteras",
+      "tripTo": "Parque Furro",
       "route": "",
       "distance": "0.6",
       "timesTraveled": "1",
@@ -6789,8 +6789,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Parque Furro",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Parque Furro",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "distance": "0.5",
       "timesTraveled": "1",
@@ -6799,8 +6799,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Mama's",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Mama's",
       "route": "",
       "distance": "0.5",
       "timesTraveled": "1",
@@ -6809,8 +6809,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Taller",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Taller",
       "route": "",
       "distance": "0.4",
       "timesTraveled": "1",
@@ -6819,8 +6819,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Clase Moto",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Clase Moto",
       "route": "",
       "distance": "23.1",
       "timesTraveled": "1",
@@ -6829,8 +6829,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Clase Moto",
-      "to": "Mama's",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Mama's",
       "route": "",
       "distance": "15.7",
       "timesTraveled": "1",
@@ -6839,8 +6839,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Pista Examen DGT",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Pista Examen DGT",
       "route": "",
       "distance": "34.2",
       "timesTraveled": "1",
@@ -6849,8 +6849,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Pista Examen DGT",
-      "to": "Oficina",
+      "tripFrom": "Pista Examen DGT",
+      "tripTo": "Oficina",
       "route": "",
       "distance": "12.2",
       "timesTraveled": "1",
@@ -6859,8 +6859,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Gasolinera (Villanueva)",
-      "to": "Estudios Mamá",
+      "tripFrom": "Gasolinera (Villanueva)",
+      "tripTo": "Estudios Mamá",
       "route": "",
       "distance": "10.5",
       "timesTraveled": "1",
@@ -6869,8 +6869,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Estudios Mamá",
-      "to": "Cash Fresh",
+      "tripFrom": "Estudios Mamá",
+      "tripTo": "Cash Fresh",
       "route": "",
       "distance": "12.8",
       "timesTraveled": "1",
@@ -6879,8 +6879,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Oficina",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Oficina",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "20.3",
       "timesTraveled": "1",
@@ -6889,8 +6889,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Gasolinera (Olivares)",
-      "to": "Puente de los Remedios",
+      "tripFrom": "Gasolinera (Olivares)",
+      "tripTo": "Puente de los Remedios",
       "route": "",
       "distance": "17",
       "timesTraveled": "1",
@@ -6899,8 +6899,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Puente de los Remedios",
-      "to": "Taller",
+      "tripFrom": "Puente de los Remedios",
+      "tripTo": "Taller",
       "route": "",
       "distance": "16.9",
       "timesTraveled": "1",
@@ -6909,8 +6909,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Taller",
-      "to": "Oficina",
+      "tripFrom": "Taller",
+      "tripTo": "Oficina",
       "route": "Pueblos",
       "distance": "17",
       "timesTraveled": "1",
@@ -6919,8 +6919,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Emma's",
-      "to": "Alameda",
+      "tripFrom": "Emma's",
+      "tripTo": "Alameda",
       "route": "",
       "distance": "3.6",
       "timesTraveled": "1",
@@ -6929,8 +6929,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Alameda",
-      "to": "Emma's",
+      "tripFrom": "Alameda",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "6.1",
       "timesTraveled": "1",
@@ -6939,8 +6939,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "24/7 Olivares",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "24/7 Olivares",
       "route": "",
       "distance": "3.8",
       "timesTraveled": "1",
@@ -6949,8 +6949,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "24/7 Olivares",
-      "to": "Policía Local Olivares",
+      "tripFrom": "24/7 Olivares",
+      "tripTo": "Policía Local Olivares",
       "route": "",
       "distance": "0.2",
       "timesTraveled": "1",
@@ -6959,8 +6959,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Policía Local Olivares",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Policía Local Olivares",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "3.8",
       "timesTraveled": "1",
@@ -6969,8 +6969,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Firebull",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Firebull",
       "route": "",
       "distance": "8.5",
       "timesTraveled": "1",
@@ -6979,8 +6979,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Firebull",
-      "to": "Emma's",
+      "tripFrom": "Firebull",
+      "tripTo": "Emma's",
       "route": "Pueblos",
       "distance": "14.7",
       "timesTraveled": "1",
@@ -6989,8 +6989,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Oficina",
-      "to": "Ikea",
+      "tripFrom": "Oficina",
+      "tripTo": "Ikea",
       "route": "Autovía",
       "distance": "8.5",
       "timesTraveled": "1",
@@ -6999,8 +6999,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Ikea",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Ikea",
+      "tripTo": "Casa Will y Fran",
       "route": "Autovía",
       "distance": "14.2",
       "timesTraveled": "1",
@@ -7009,8 +7009,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Casa Guada y Arjona",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Casa Guada y Arjona",
       "route": "",
       "distance": "9.8",
       "timesTraveled": "1",
@@ -7019,8 +7019,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Casa Guada y Arjona",
-      "to": "Casa Will y Fran",
+      "tripFrom": "Casa Guada y Arjona",
+      "tripTo": "Casa Will y Fran",
       "route": "",
       "distance": "9.8",
       "timesTraveled": "1",
@@ -7029,8 +7029,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mama's",
-      "to": "Oficina",
+      "tripFrom": "Mama's",
+      "tripTo": "Oficina",
       "route": "",
       "distance": "12.9",
       "timesTraveled": "1",
@@ -7039,8 +7039,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Oficina",
-      "to": "Mama's",
+      "tripFrom": "Oficina",
+      "tripTo": "Mama's",
       "route": "",
       "distance": "16.7",
       "timesTraveled": "1",
@@ -7049,8 +7049,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Mama's",
-      "to": "Firebull",
+      "tripFrom": "Mama's",
+      "tripTo": "Firebull",
       "route": "",
       "distance": "1.3",
       "timesTraveled": "1",
@@ -7059,8 +7059,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Firebull",
-      "to": "Gasolinera (Salteras)",
+      "tripFrom": "Firebull",
+      "tripTo": "Gasolinera (Salteras)",
       "route": "",
       "distance": "0.1",
       "timesTraveled": "1",
@@ -7069,8 +7069,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (Salteras)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (Salteras)",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "14.4",
       "timesTraveled": "1",
@@ -7079,8 +7079,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "PDA - Triana",
       "distance": "8.2",
       "timesTraveled": "1",
@@ -7089,8 +7089,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Oficina",
-      "to": "Alameda",
+      "tripFrom": "Oficina",
+      "tripTo": "Alameda",
       "route": "",
       "distance": "4.3",
       "timesTraveled": "1",
@@ -7099,8 +7099,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Alameda",
-      "to": "Oficina",
+      "tripFrom": "Alameda",
+      "tripTo": "Oficina",
       "route": "",
       "distance": "5.5",
       "timesTraveled": "1",
@@ -7109,8 +7109,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Cartuja",
       "distance": "8.8",
       "timesTraveled": "1",
@@ -7119,8 +7119,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Cartuja",
       "distance": "8.3",
       "timesTraveled": "1",
@@ -7129,8 +7129,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "Supernorte",
       "distance": "9.1",
       "timesTraveled": "1",
@@ -7139,8 +7139,8 @@
       "avgTraffic": "Moderado"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "Supernorte",
       "distance": "8.3",
       "timesTraveled": "1",
@@ -7149,8 +7149,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Clase Moto",
+      "tripFrom": "Emma's",
+      "tripTo": "Clase Moto",
       "route": "",
       "distance": "4.13",
       "timesTraveled": "3",
@@ -7159,8 +7159,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Clase Moto",
-      "to": "Oficina",
+      "tripFrom": "Clase Moto",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "distance": "5.6",
       "timesTraveled": "1",
@@ -7169,8 +7169,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Gasolinera (San Lazaro)",
+      "tripFrom": "Emma's",
+      "tripTo": "Gasolinera (San Lazaro)",
       "route": "",
       "distance": "1.87",
       "timesTraveled": "3",
@@ -7179,8 +7179,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Oficina",
       "route": "Paseo Colón",
       "distance": "5.4",
       "timesTraveled": "1",
@@ -7189,8 +7189,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Oficina",
-      "to": "Emma's",
+      "tripFrom": "Oficina",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "6.95",
       "timesTraveled": "2",
@@ -7199,8 +7199,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Montana Shop Sevilla",
+      "tripFrom": "Emma's",
+      "tripTo": "Montana Shop Sevilla",
       "route": "",
       "distance": "4.7",
       "timesTraveled": "1",
@@ -7209,8 +7209,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Montana Shop Sevilla",
-      "to": "Estudio Canto",
+      "tripFrom": "Montana Shop Sevilla",
+      "tripTo": "Estudio Canto",
       "route": "",
       "distance": "5.1",
       "timesTraveled": "1",
@@ -7219,8 +7219,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Tren (Santa Justa)",
+      "tripFrom": "Emma's",
+      "tripTo": "Tren (Santa Justa)",
       "route": "",
       "distance": "3.8",
       "timesTraveled": "1",
@@ -7229,8 +7229,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Tren (Santa Justa)",
-      "to": "Estudio Canto",
+      "tripFrom": "Tren (Santa Justa)",
+      "tripTo": "Estudio Canto",
       "route": "",
       "distance": "2.7",
       "timesTraveled": "1",
@@ -7239,8 +7239,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Oficina",
+      "tripFrom": "Emma's",
+      "tripTo": "Oficina",
       "route": "",
       "distance": "7.2",
       "timesTraveled": "1",
@@ -7249,8 +7249,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "Plaza de Armas",
+      "tripFrom": "Emma's",
+      "tripTo": "Plaza de Armas",
       "route": "",
       "distance": "4.6",
       "timesTraveled": "2",
@@ -7259,8 +7259,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Plaza de Armas",
-      "to": "Emma's",
+      "tripFrom": "Plaza de Armas",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "4.8",
       "timesTraveled": "2",
@@ -7269,8 +7269,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Esteticién Almudena",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Esteticién Almudena",
       "route": "",
       "distance": "13.8",
       "timesTraveled": "1",
@@ -7279,8 +7279,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Esteticién Almudena",
-      "to": "Tren (Santa Justa)",
+      "tripFrom": "Esteticién Almudena",
+      "tripTo": "Tren (Santa Justa)",
       "route": "",
       "distance": "18.2",
       "timesTraveled": "1",
@@ -7289,8 +7289,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Tren (Santa Justa)",
-      "to": "Chino Pino Montano",
+      "tripFrom": "Tren (Santa Justa)",
+      "tripTo": "Chino Pino Montano",
       "route": "",
       "distance": "5.8",
       "timesTraveled": "1",
@@ -7299,8 +7299,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Chino Pino Montano",
-      "to": "Emma's",
+      "tripFrom": "Chino Pino Montano",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "1.4",
       "timesTraveled": "1",
@@ -7309,8 +7309,8 @@
       "avgTraffic": "Sin tráfico"
     },
     {
-      "from": "Emma's",
-      "to": "Taller",
+      "tripFrom": "Emma's",
+      "tripTo": "Taller",
       "route": "",
       "distance": "19.2",
       "timesTraveled": "1",
@@ -7319,8 +7319,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Taller",
-      "to": "Emma's",
+      "tripFrom": "Taller",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "19.8",
       "timesTraveled": "1",
@@ -7329,8 +7329,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Oficina",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Oficina",
       "route": "",
       "distance": "5.5",
       "timesTraveled": "1",
@@ -7339,8 +7339,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Oficina",
-      "to": "Gasolinera (San Lazaro)",
+      "tripFrom": "Oficina",
+      "tripTo": "Gasolinera (San Lazaro)",
       "route": "",
       "distance": "5.8",
       "timesTraveled": "1",
@@ -7349,8 +7349,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Gasolinera (San Lazaro)",
-      "to": "Emma's",
+      "tripFrom": "Gasolinera (San Lazaro)",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "2",
       "timesTraveled": "1",
@@ -7359,8 +7359,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Estudio Canto",
-      "to": "Harakiri Tattoo studio",
+      "tripFrom": "Estudio Canto",
+      "tripTo": "Harakiri Tattoo studio",
       "route": "",
       "distance": "4.8",
       "timesTraveled": "1",
@@ -7369,8 +7369,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Harakiri Tattoo studio",
-      "to": "Emma's",
+      "tripFrom": "Harakiri Tattoo studio",
+      "tripTo": "Emma's",
       "route": "",
       "distance": "1",
       "timesTraveled": "1",
@@ -7379,8 +7379,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Emma's",
-      "to": "PirataMotos",
+      "tripFrom": "Emma's",
+      "tripTo": "PirataMotos",
       "route": "",
       "distance": "15.3",
       "timesTraveled": "1",
@@ -7389,8 +7389,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "PirataMotos",
-      "to": "Taller",
+      "tripFrom": "PirataMotos",
+      "tripTo": "Taller",
       "route": "",
       "distance": "15.3",
       "timesTraveled": "1",
@@ -7399,8 +7399,8 @@
       "avgTraffic": "Denso"
     },
     {
-      "from": "Casa Will y Fran",
-      "to": "Emma's",
+      "tripFrom": "Casa Will y Fran",
+      "tripTo": "Emma's",
       "route": "Autovía",
       "distance": "25.1",
       "timesTraveled": "1",

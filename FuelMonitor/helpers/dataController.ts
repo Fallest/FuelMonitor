@@ -1,3 +1,6 @@
+import * as SQLite from 'expo-sqlite';
+import * as Sharing from 'expo-sharing';
+import * as FileSystem from 'expo-file-system';
 /**
  * DataController
  */
@@ -9,7 +12,7 @@ export const getData = async (key: string) => {
   try {
     const jsonValue = await AsyncStorage.getItem(key);
     return jsonValue != null ? JSON.parse(jsonValue) : null;
-  } catch (e) {
+  } catch(e) {
     // error reading value
   }
 };
@@ -27,3 +30,12 @@ export const storeTrip = async (value: Trip) => {
     // saving error
   }
 };
+
+export async function shareDatabase() {
+  await Sharing.shareAsync(
+    FileSystem.documentDirectory + 'SQLite/main', 
+    {dialogTitle: 'share or copy your DB via'}
+  ).catch(error =>{
+    console.log(error);
+  })
+}

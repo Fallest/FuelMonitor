@@ -1,6 +1,5 @@
 import * as SQLite from 'expo-sqlite';
 import { ImportObject, Inspection, Place, Refuel, Repair, Vehicle } from '@/constants/types';
-import * as fs from 'fs';
 import * as FileSystem from 'expo-file-system';
 import * as csv from 'csv-parser';
 import { Trip } from '../constants/types';
@@ -11,7 +10,7 @@ import { Trip } from '../constants/types';
 
 const csvFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/import/trips.csv';
 const jsonFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/result.json';
-const jsonImportFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/db.json';
+const jsonImportFile = 'data/db.json';
 
 /* function readCsv(csvFile: string) {
   fs.createReadStream(csvFile)
@@ -42,8 +41,8 @@ const jsonImportFile = '/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/d
 /**
  * Reads a JSON file and returns the data, formated in an object
  */
-function readJsonImportFile(importFile: string): ImportObject {
-  const jsonData = fs.readFileSync(importFile, 'utf8');
+async function readJsonImportFile(importFile: string): Promise<ImportObject> {
+  const jsonData = await FileSystem.readAsStringAsync(importFile , {encoding: 'utf8'});
   const data = JSON.parse(jsonData);
 
   const trips = data["trips"];
@@ -65,14 +64,10 @@ function readJsonImportFile(importFile: string): ImportObject {
   };
 }
 
-export async function createDataBaseTables() {
+export function createDataBaseTables() {
 
-  const db = await SQLite.openDatabaseAsync('/home/fallest/Documents/GitHub/FuelMonitor/FuelMonitor/data/fuelMonitor.db', );
-  FileSystem.downloadAsync(
-    FileSystem.documentDirectory + 'fuelMonitor.db', 
-    FileSystem.documentDirectory + 'fuelMonitor.db'
-  )
-  await db.execAsync(`
+  const db = SQLite.openDatabaseSync('fuelMonitor.db');
+  db.execSync(`
   PRAGMA journal_mode = WAL;
 
   CREATE TABLE IF NOT EXISTS vehicles (
@@ -86,9 +81,9 @@ export async function createDataBaseTables() {
    
   CREATE TABLE IF NOT EXISTS trips (
     id INTEGER PRIMARY KEY NOT NULL, 
-    vehicle TEXT NOT NULL
-    from TEXT NOT NULL,
-    to TEXT NOT NULL,
+    vehicle TEXT NOT NULL,
+    tripFrom TEXT NOT NULL,
+    tripTo TEXT NOT NULL,
     distance INTEGER NOT NULL,
     time INTEGER NOT NULL,
     date TEXT NOT NULL,
@@ -121,8 +116,8 @@ export async function createDataBaseTables() {
   CREATE TABLE IF NOT EXISTS inspections (
     id INTEGER PRIMARY KEY NOT NULL, 
     date TEXT NOT NULL,
-    vehicle TEXT NOT NULL
-    notes TEXT,
+    vehicle TEXT NOT NULL,
+    notes TEXT
   );
 
   CREATE TABLE IF NOT EXISTS repairs (
@@ -130,11 +125,26 @@ export async function createDataBaseTables() {
     date TEXT NOT NULL,
     cost REAL NOT NULL,
     totalKmsAtRepair INTEGER NOT NULL,
-    vehicle TEXT NOT NULL
-    notes TEXT,
+    vehicle TEXT NOT NULL,
+    notes TEXT
   );
   
   `);
+
+  db.closeSync();
+}
+
+export function dropTables() {
+  const db = SQLite.openDatabaseSync('fuelMonitor.db');
+  db.execSync(`
+  DROP TABLE IF EXISTS vehicles;
+  DROP TABLE IF EXISTS trips;
+  DROP TABLE IF EXISTS places;
+  DROP TABLE IF EXISTS refuels;
+  DROP TABLE IF EXISTS inspections;
+  DROP TABLE IF EXISTS repairs;
+  `);
+  db.closeSync();
 }
 
 async function insertImportIntoDB(importObject: ImportObject) {
@@ -146,24 +156,32 @@ async function insertImportIntoDB(importObject: ImportObject) {
   const places = importObject.places;
   const vehicles = importObject.vehicles;
 
-  const db = await SQLite.openDatabaseAsync('fuelMonitor');
+  const db = SQLite.openDatabaseSync('fuelMonitor');
 
-  trips && await insertTripsIntoDB(db, trips);
-  refuels && await insertRefuelsIntoDB(db, refuels);
-  inspections && await insertInspectionsIntoDB(db, inspections);
-  repairs && await insertRepairsIntoDB(db, repairs);
-  places && await insertPlacesIntoDB(db, places);
-  vehicles && await insertVehiclesIntoDB(db, vehicles);
+  trips && insertTripsIntoDB(db, trips);
+  console.log("Trips added");
+  refuels && insertRefuelsIntoDB(db, refuels);
+  console.log("Refuels added");
+  inspections && insertInspectionsIntoDB(db, inspections);
+  console.log("Inspections added");
+  repairs && insertRepairsIntoDB(db, repairs);
+  console.log("Repairs added");
+  places && insertPlacesIntoDB(db, places);
+  console.log("Places added");
+  vehicles && insertVehiclesIntoDB(db, vehicles);
+  console.log("Vehicles added");
+
+  db.closeSync();
 }
 
-async function insertTripsIntoDB(db: SQLite.SQLiteDatabase, trips: Trip[]) {
+function insertTripsIntoDB(db: SQLite.SQLiteDatabase, trips: Trip[]) {
   trips?.forEach((trip: Trip) => {
-    db.runAsync(
-      'INSERT INTO trips (id, vehicle, from, to, distance, time, date, fuelRemaining, driving, trafficConditions, route, notes, load) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    db.runSync(
+      'INSERT INTO trips (id, vehicle, tripFrom, tripTo, distance, time, date, fuelRemaining, driving, trafficConditions, route, notes, load) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', 
       trip.id,
       trip.vehicle.licensePlate,
-      trip.from.name,
-      trip.to.name,
+      trip.tripFrom.name,
+      trip.tripTo.name,
       trip.distance,
       trip.time,
       trip.date,
@@ -177,9 +195,9 @@ async function insertTripsIntoDB(db: SQLite.SQLiteDatabase, trips: Trip[]) {
   })
 }
 
-async function insertRefuelsIntoDB(db: SQLite.SQLiteDatabase, refuels: Refuel[]) {
+function insertRefuelsIntoDB(db: SQLite.SQLiteDatabase, refuels: Refuel[]) {
   refuels?.forEach((refuel: Refuel) => {
-    db.runAsync(
+    db.runSync(
       'INSERT INTO refuels (date, cost, liters, fuelRemaining, totalKmsAtRefuel, vehicle) VALUES (?, ?, ?, ?, ?, ?)',
       refuel.date,
       refuel.cost,
@@ -191,9 +209,9 @@ async function insertRefuelsIntoDB(db: SQLite.SQLiteDatabase, refuels: Refuel[])
   })
 }
 
-async function insertVehiclesIntoDB(db: SQLite.SQLiteDatabase, vehicles: Vehicle[]) {
+function insertVehiclesIntoDB(db: SQLite.SQLiteDatabase, vehicles: Vehicle[]) {
   vehicles?.forEach((vehicle: Vehicle) => {
-    db.runAsync(
+    db.runSync(
       'INSERT INTO vehicles (licensePlate, model, odometer, type, fuelType, vin) VALUES (?, ?, ?, ?, ?, ?)',
       vehicle.licensePlate,
       vehicle.model,
@@ -205,9 +223,9 @@ async function insertVehiclesIntoDB(db: SQLite.SQLiteDatabase, vehicles: Vehicle
   })
 }
 
-async function insertInspectionsIntoDB(db: SQLite.SQLiteDatabase, inspections: Inspection[]) {
+function insertInspectionsIntoDB(db: SQLite.SQLiteDatabase, inspections: Inspection[]) {
   inspections?.forEach((inspection: Inspection) => {
-    db.runAsync(
+    db.runSync(
       'INSERT INTO inspections (date, vehicle, notes) VALUES (?, ?, ?)',
       inspection.date,
       inspection.vehicle.licensePlate,
@@ -216,9 +234,9 @@ async function insertInspectionsIntoDB(db: SQLite.SQLiteDatabase, inspections: I
   })
 }
 
-async function insertRepairsIntoDB(db: SQLite.SQLiteDatabase, repairs: Repair[]) {
+function insertRepairsIntoDB(db: SQLite.SQLiteDatabase, repairs: Repair[]) {
   repairs?.forEach((repair: Repair) => {
-    db.runAsync(
+    db.runSync(
       'INSERT INTO repairs (date, cost, totalKmsAtRepair, vehicle, notes) VALUES (?, ?, ?, ?, ?)',
       repair.date,
       repair.cost,
@@ -229,9 +247,9 @@ async function insertRepairsIntoDB(db: SQLite.SQLiteDatabase, repairs: Repair[])
   })
 }
 
-async function insertPlacesIntoDB(db: SQLite.SQLiteDatabase, places: Place[]) {
+function insertPlacesIntoDB(db: SQLite.SQLiteDatabase, places: Place[]) {
   places?.forEach((place: Place) => {
-    db.runAsync(
+    db.runSync(
       'INSERT INTO places (name, latitude, longitude, zoom) VALUES (?, ?, ?, ?)',
       place.name,
       place.latitude || '',
@@ -241,7 +259,9 @@ async function insertPlacesIntoDB(db: SQLite.SQLiteDatabase, places: Place[]) {
   })
 }
 
-export async function importData() {
-  await createDataBaseTables();
-  await insertImportIntoDB(readJsonImportFile(jsonImportFile));
+export async function importData(importFileURI: string) {
+  dropTables();
+  createDataBaseTables();
+  let result = await readJsonImportFile(importFileURI)
+  insertImportIntoDB(result);
 }

@@ -50,8 +50,8 @@ export type Vehicle = {
 export type Trip = {
   id: number;
   vehicle: Vehicle;
-  from: Place;
-  to: Place;
+  tripFrom: Place;
+  tripTo: Place;
   distance: number;
   time: number;
   date: string;
@@ -66,8 +66,8 @@ export type Trip = {
 export type TripStats = {
   id: number;
   vehicle: Vehicle;
-  from: Place;
-  to: Place;
+  tripFrom: Place;
+  tripTo: Place;
   route: string;
   distance: number;
   timesTraveled: number;
