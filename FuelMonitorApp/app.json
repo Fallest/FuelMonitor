@@ -1,0 +1,12 @@
+{
+  "name": "FuelMonitorApp",
+  "slug": "FuelMonitorApp",
+  "description": "Trip, fuel, and vehicle tracking app, to help you monitorize maintenance, study your trips and keep fuel efficiency as high as possible.",
+  "version": "0.1",
+  "githubUrl": "https://github.com/Fallest/FuelMonitor",
+  "orientation": "portrait",
+  "plugins": [
+    "expo-router"
+  ],
+  "backgroundColor": "#252020"
+}

@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@hooks/*": [
+        "./hooks/*"
+      ],
+      "@assets/*": [
+        "./assets/*"
+      ],
+      "@components/*": [
+        "./components/*"
+      ],
+      "@constants/*": [
+        "./constants/*"
+      ],
+      "@data/*": [
+        "./data/*"
+      ],
+      "@helpers/*": [
+        "./helpers/*"
+      ]
+    }
+  },
+  "extends": "expo/tsconfig.base.json"
+}
