@@ -11,7 +11,8 @@ module.exports = function (api) {
             '@assets': './assets',
             '@components': './components',
             '@data': './data',
-            '@constants': './constants',
+            '@types': './types',
+            '@customTypes': './customTypes',
             '@data': './data',
             '@hooks': './hooks'
           },

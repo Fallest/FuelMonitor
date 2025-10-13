@@ -1,8 +1,7 @@
-import { Inspection, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "@constants/types";
-import AsyncStorage from "@react-native-async-storage/async-storage";
+import { Inspection, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "../customTypes/types";
 import { readJsonImportFile } from "./test";
 
-export const AsyncStorageKeyValues = {
+export const StorageKeyValues = {
   trips: 'trips',
   vehicles: 'vehicles',
   stats: 'stats',
@@ -39,7 +38,7 @@ export const loadAllTestData = () => {
  * @param key Key of stored value
  * @returns Key's value if found
  */
-export const getData = (key: typeof AsyncStorageKeyValues[keyof typeof AsyncStorageKeyValues]) => {
+export const getData = (key: typeof StorageKeyValues[keyof typeof StorageKeyValues]) => {
   const jsonValue = localStorage.getItem(key);
   return jsonValue != null ? JSON.parse(jsonValue) : null;
 };

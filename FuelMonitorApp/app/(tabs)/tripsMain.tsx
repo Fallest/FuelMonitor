@@ -4,7 +4,7 @@ import ParallaxScrollView from "@components/ParallaxScrollView";
 import { ThemedText } from "@components/ThemedText";
 import { ThemedView } from "@components/ThemedView";
 import { FontAwesome6 } from "@expo/vector-icons";
-import TripListElement from "@components/tripScreen/TripListElement";
+import TripListElement from "@components/trips/TripListElement";
 
 export default function TripsMainScreen() {
   return (

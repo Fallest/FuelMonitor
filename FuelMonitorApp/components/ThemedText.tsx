@@ -1,6 +1,7 @@
 import { Text, type TextProps, StyleSheet } from 'react-native';
 
 import { useThemeColor } from '@hooks/useThemeColor';
+import { Colors } from '@customTypes/Colors';
 
 export type ThemedTextProps = TextProps & {
   lightColor?: string;
@@ -33,28 +34,31 @@ export function ThemedText({
   );
 }
 
+const sizing = 0.7;
+
 const styles = StyleSheet.create({
   default: {
-    fontSize: 16,
-    lineHeight: 24,
+    fontSize: 16 * sizing,
+    lineHeight: 24 * sizing,
   },
   defaultSemiBold: {
-    fontSize: 16,
-    lineHeight: 24,
+    fontSize: 16 * sizing,
+    lineHeight: 24 * sizing,
     fontWeight: '600',
   },
   title: {
-    fontSize: 32,
+    fontSize: 32 * sizing,
     fontWeight: 'bold',
-    lineHeight: 32,
+    lineHeight: 32 * sizing,
   },
   subtitle: {
-    fontSize: 20,
+    fontSize: 20 * sizing,
     fontWeight: 'bold',
+    color: Colors.dark.tabIconDefault
   },
   link: {
-    lineHeight: 30,
-    fontSize: 16,
+    lineHeight: 30 * sizing,
+    fontSize: 16 * sizing,
     color: '#0a7ea4',
   },
 });

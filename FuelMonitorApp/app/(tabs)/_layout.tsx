@@ -3,7 +3,7 @@ import React from "react";
 
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { TabBarIcon } from "@components/navigation/TabBarIcon";
-import { Colors } from "@constants/Colors";
+import { Colors } from "../../customTypes/Colors";
 import { useColorScheme } from "@hooks/useColorScheme";
 
 export default function TabLayout() {

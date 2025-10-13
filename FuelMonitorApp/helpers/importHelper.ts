@@ -1,6 +1,6 @@
-import { ImportObject, Inspection, Place, Refuel, Repair, Vehicle } from '../constants/types';
+import { ImportObject, Inspection, Place, Refuel, Repair, Vehicle } from '../customTypes/types';
 import * as csv from 'csv-parser';
-import { Trip } from '../constants/types';
+import { Trip } from '../customTypes/types';
 import { File } from 'expo-file-system';
 
 /**

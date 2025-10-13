@@ -1,5 +1,5 @@
 import { ThemedText } from "@components/ThemedText";
-import { Trip } from "@constants/types";
+import { Trip } from "@customTypes/types";
 import { useEffect, useState } from "react";
 import { ThemedView } from "../ThemedView";
 import { AsyncStorageKeyValues, getData } from "@helpers/dataController";

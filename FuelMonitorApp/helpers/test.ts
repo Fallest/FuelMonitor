@@ -1,4 +1,4 @@
-import { ImportObject, Inspection, ODrivingType, OTrafficConditions, Place, Refuel, Repair, Trip, TripStats, Vehicle } from '@constants/types';
+import { ImportObject, Inspection, ODrivingType, OTrafficConditions, Place, Refuel, Repair, Trip, TripStats, Vehicle } from '../customTypes/types';
 import * as fs from 'fs';
 
 /**

@@ -3,8 +3,7 @@ import { StyleSheet } from "react-native";
 
 import ParallaxScrollView from "@components/ParallaxScrollView";
 import { ThemedText } from "@components/ThemedText";
-import { ThemedView } from "@components/ThemedView";
-import PlaceListElement from "@components/tripScreen/PlaceListElement";
+import PlacesListing from "@components/places/PlaceListing";
 
 export default function PlacesMainScreen() {
   return (
@@ -14,10 +13,8 @@ export default function PlacesMainScreen() {
         <Ionicons size={310} name="location" style={styles.headerImage} />
       }
     >
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Places</ThemedText>
-      </ThemedView>
-      <PlaceListElement />
+      <ThemedText type="title">Places</ThemedText>
+      <PlacesListing />
     </ParallaxScrollView>
   );
 }
@@ -28,9 +25,5 @@ const styles = StyleSheet.create({
     bottom: -90,
     left: -35,
     position: "absolute",
-  },
-  titleContainer: {
-    flexDirection: "row",
-    gap: 8,
-  },
+  }
 });
