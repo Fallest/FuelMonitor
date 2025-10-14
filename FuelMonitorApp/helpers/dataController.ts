@@ -1,5 +1,7 @@
+import { Platform } from "react-native";
 import { Inspection, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "../customTypes/types";
 import { readJsonImportFile } from "./test";
+import * as SecureStore from 'expo-secure-store';
 
 export const StorageKeyValues = {
   trips: 'trips',
@@ -20,7 +22,11 @@ export const loadAllTestData = () => {
     repairs,
     places,
     vehicles,
-  } = readJsonImportFile()
+  } = readJsonImportFile();
+
+  if (Platform.OS == "android" && SecureStore.getItem('testDataLoaded') == 'true') return;
+
+  if (Platform.OS == "web") localStorage.clear();
 
   storeTrips(trips);
   storeTripStats(stats);
@@ -30,7 +36,7 @@ export const loadAllTestData = () => {
   storePlaces(places);
   storeVehicles(vehicles);
 
-  return [true];
+  if (Platform.OS == "android") SecureStore.setItem('testDataLoaded', 'true');
 }
 
 /**
@@ -39,7 +45,11 @@ export const loadAllTestData = () => {
  * @returns Key's value if found
  */
 export const getData = (key: typeof StorageKeyValues[keyof typeof StorageKeyValues]) => {
-  const jsonValue = localStorage.getItem(key);
+  let jsonValue: string;
+
+  if (Platform.OS == 'web') jsonValue = localStorage.getItem(key);
+  else jsonValue = SecureStore.getItem(key);
+
   return jsonValue != null ? JSON.parse(jsonValue) : null;
 };
 
@@ -47,7 +57,7 @@ export const getData = (key: typeof StorageKeyValues[keyof typeof StorageKeyValu
  * Stores Trip objects in the AsyncStorage with the key "trips"
  */
 export const storeTrip = (trip: Trip) => {
-  let storedTrips = localStorage.getItem('trips');
+  let storedTrips = Platform.OS == 'web' ? localStorage.getItem('trips') : SecureStore.getItem('trips')
   if (!storedTrips) {
     storedTrips = JSON.stringify([trip]);
   } else {
@@ -55,7 +65,7 @@ export const storeTrip = (trip: Trip) => {
     jsonValue.push(trip);
     storedTrips = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('trips', storedTrips);
+  Platform.OS == 'web' ? localStorage.setItem('trips', storedTrips) : SecureStore.setItem('trips', storedTrips)
 };
 
 export const storeTrips = async (trips: Trip[]) => {
@@ -65,7 +75,7 @@ export const storeTrips = async (trips: Trip[]) => {
  * Stores Vehicle objects in the AsyncStorage with the key "vehicles"
  */
 export const storeVehicle = (vehicle: Vehicle) => {
-  let storedVehicles = localStorage.getItem('vehicles');
+  let storedVehicles = Platform.OS == 'web' ? localStorage.getItem('vehicles') : SecureStore.getItem('vehicles')
   if (!storedVehicles) {
     storedVehicles = JSON.stringify([vehicle]);
   } else {
@@ -73,7 +83,7 @@ export const storeVehicle = (vehicle: Vehicle) => {
     jsonValue.push(vehicle);
     storedVehicles = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('vehicles', storedVehicles);
+  Platform.OS == 'web' ? localStorage.setItem('vehicles', storedVehicles) : SecureStore.setItem('vehicles', storedVehicles)
 };
 
 export const storeVehicles = async (vehicles: Vehicle[]) => {
@@ -84,7 +94,7 @@ export const storeVehicles = async (vehicles: Vehicle[]) => {
  * Stores TripStats objects in the AsyncStorage with the key "stats"
  */
 export const storeTripStat = (stats: TripStats) => {
-  let storedTripStatss = localStorage.getItem('stats');
+  let storedTripStatss = Platform.OS == 'web' ? localStorage.getItem('stats') : SecureStore.getItem('stats')
   if (!storedTripStatss) {
     storedTripStatss = JSON.stringify([stats]);
   } else {
@@ -92,7 +102,7 @@ export const storeTripStat = (stats: TripStats) => {
     jsonValue.push(stats);
     storedTripStatss = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('stats', storedTripStatss);
+  Platform.OS == 'web' ? localStorage.setItem('stats', storedTripStatss) : SecureStore.setItem('stats', storedTripStatss)
 };
 
 export const storeTripStats = async (stats: TripStats[]) => {
@@ -103,7 +113,7 @@ export const storeTripStats = async (stats: TripStats[]) => {
  * Stores Repair objects in the AsyncStorage with the key "repairs"
  */
 export const storeRepair = (repair: Repair) => {
-  let storedRepairs = localStorage.getItem('repairs');
+  let storedRepairs = Platform.OS == 'web' ? localStorage.getItem('repairs') : SecureStore.getItem('repairs')
   if (!storedRepairs) {
     storedRepairs = JSON.stringify([repair]);
   } else {
@@ -111,7 +121,7 @@ export const storeRepair = (repair: Repair) => {
     jsonValue.push(repair);
     storedRepairs = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('repairs', storedRepairs);
+  Platform.OS == 'web' ? localStorage.setItem('repairs', storedRepairs) : SecureStore.setItem('repairs', storedRepairs)
 };
 
 export const storeRepairs = async (repairs: Repair[]) => {
@@ -122,7 +132,7 @@ export const storeRepairs = async (repairs: Repair[]) => {
  * Stores Refuel objects in the AsyncStorage with the key "refuels"
  */
 export const storeRefuel = (refuel: Refuel) => {
-  let storedRefuels = localStorage.getItem('refuels');
+  let storedRefuels = Platform.OS == 'web' ? localStorage.getItem('refuels') : SecureStore.getItem('refuels')
   if (!storedRefuels) {
     storedRefuels = JSON.stringify([refuel]);
   } else {
@@ -130,7 +140,7 @@ export const storeRefuel = (refuel: Refuel) => {
     jsonValue.push(refuel);
     storedRefuels = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('refuels', storedRefuels);
+  Platform.OS == 'web' ? localStorage.setItem('refuels', storedRefuels) : SecureStore.setItem('refuels', storedRefuels)
 };
 
 export const storeRefuels = async (refuels: Refuel[]) => {
@@ -141,7 +151,7 @@ export const storeRefuels = async (refuels: Refuel[]) => {
  * Stores Place objects in the AsyncStorage with the key "places"
  */
 export const storePlace = (place: Place) => {
-  let storedPlaces = localStorage.getItem('places');
+  let storedPlaces = Platform.OS == 'web' ? localStorage.getItem('places') : SecureStore.getItem('places')
   if (!storedPlaces) {
     storedPlaces = JSON.stringify([place]);
   } else {
@@ -149,7 +159,7 @@ export const storePlace = (place: Place) => {
     jsonValue.push(place);
     storedPlaces = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('places', storedPlaces);
+  Platform.OS == 'web' ? localStorage.setItem('places', storedPlaces) : SecureStore.setItem('places', storedPlaces)
 };
 
 export const storePlaces = async (places: Place[]) => {
@@ -160,7 +170,7 @@ export const storePlaces = async (places: Place[]) => {
  * Stores Inspection objects in the AsyncStorage with the key "inspections"
  */
 export const storeInspection = (inspection: Inspection) => {
-  let storedInspections = localStorage.getItem('inspections');
+  let storedInspections = Platform.OS == 'web' ? localStorage.getItem('inspections') : SecureStore.getItem('inspections')
   if (!storedInspections) {
     storedInspections = JSON.stringify([inspection]);
   } else {
@@ -168,7 +178,7 @@ export const storeInspection = (inspection: Inspection) => {
     jsonValue.push(inspection);
     storedInspections = JSON.stringify(jsonValue);
   }
-  localStorage.setItem('inspections', storedInspections);
+  Platform.OS == 'web' ? localStorage.setItem('inspections', storedInspections) : SecureStore.setItem('inspections', storedInspections)
 };
 
 export const storeInspections = async (inspections: Inspection[]) => {

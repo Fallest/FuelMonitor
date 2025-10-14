@@ -1,29 +1,27 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { StyleSheet } from "react-native";
 
-import ParallaxScrollView from "@components/ParallaxScrollView";
-import { ThemedText } from "@components/ThemedText";
 import PlacesListing from "@components/places/PlaceListing";
+import { ThemedText } from "@components/ThemedText";
+import { SafeAreaView } from "react-native-safe-area-context";
+import { Colors } from "@customTypes/Colors";
 
 export default function PlacesMainScreen() {
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: "#D0D0D0", dark: "#353636" }}
-      headerImage={
-        <Ionicons size={310} name="location" style={styles.headerImage} />
-      }
-    >
-      <ThemedText type="title">Places</ThemedText>
+    <SafeAreaView style={styles.areaView}>
+      <ThemedText style={styles.pageTitle}>Places</ThemedText>
       <PlacesListing />
-    </ParallaxScrollView>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  headerImage: {
-    color: "#808080",
-    bottom: -90,
-    left: -35,
-    position: "absolute",
+  areaView: {
+    padding: 20
+  },
+  pageTitle: {
+    padding: 20,
+    fontSize: 40,
+    fontStyle: "italic",
+    color: Colors.dark.tabIconDefault
   }
 });

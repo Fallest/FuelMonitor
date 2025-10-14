@@ -1,9 +1,8 @@
 import { Place } from "@customTypes/types";
 import { StorageKeyValues, getData } from "@helpers/dataController";
-import { List } from "@mui/material";
 import { useEffect, useState } from "react";
+import { FlatList } from "react-native";
 import PlacesListingElement from "./PlaceListingElement";
-import { StyleSheet } from "react-native";
 
 export default function PlacesListing() {
   const [places, setPlaces] = useState<Place[]>([]);
@@ -17,11 +16,11 @@ export default function PlacesListing() {
   }, []);
 
   return (
-    <List disablePadding>
-      {places && places.map((place, index) =>
-        <PlacesListingElement place={place} index={index} />
-      )}
-    </List>
+    <FlatList
+      data={places}
+      renderItem={({ item }) => <PlacesListingElement place={item} />}
+      keyExtractor={(place) => place.name}
+    />
   );
 }
 
