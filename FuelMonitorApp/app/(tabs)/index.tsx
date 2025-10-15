@@ -7,6 +7,7 @@ import { Colors } from "@customTypes/Colors";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function StatsScreen() {
+
   return (
     <SafeAreaView style={styles.areaView}>
       <ThemedText style={styles.pageTitle}>Stats</ThemedText>
@@ -14,8 +15,6 @@ export default function StatsScreen() {
     </SafeAreaView>
   );
 }
-
-
 
 const styles = StyleSheet.create({
   areaView: {

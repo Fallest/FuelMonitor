@@ -1,14 +1,11 @@
 import { Tabs } from "expo-router";
 import React from "react";
 
-import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { TabBarIcon } from "@components/navigation/TabBarIcon";
+import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
 import { Colors } from "../../customTypes/Colors";
-import { useColorScheme } from "@hooks/useColorScheme";
 
 export default function TabLayout() {
-  const colorScheme = useColorScheme();
-
   return (
     <Tabs
       screenOptions={{

@@ -14,17 +14,15 @@ export default function RootLayout() {
   const [loaded] = useFonts({
     SpaceMono: require('@assets/fonts/SpaceMono-Regular.ttf'),
   });
-
+  const dataLoaded = loadAllTestData()
 
   useEffect(() => {
     loadAllTestData();
-  }, [])
 
-  useEffect(() => {
-    if (loaded) {
+    if (loaded && dataLoaded) {
       SplashScreen.hideAsync();
     }
-  }, [loaded]);
+  }, [loaded, dataLoaded]);
 
   if (!loaded) {
     return null;
