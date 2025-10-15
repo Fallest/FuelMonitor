@@ -1,34 +1,30 @@
-import Ionicons from "@expo/vector-icons/Ionicons";
 import { StyleSheet } from "react-native";
 
-import ParallaxScrollView from "@components/ParallaxScrollView";
+import Listing from "@components/listings/Listing";
+import { TripStatListingElement } from "@components/stats/TripStatListingElement";
 import { ThemedText } from "@components/ThemedText";
-import { ThemedView } from "@components/ThemedView";
+import { Colors } from "@customTypes/Colors";
+import { SafeAreaView } from "react-native-safe-area-context";
 
-export default function StatsMainScreen() {
+export default function StatsScreen() {
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: "#D0D0D0", dark: "#353636" }}
-      headerImage={
-        <Ionicons size={310} name="car" style={styles.headerImage} />
-      }
-    >
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Stats</ThemedText>
-      </ThemedView>
-    </ParallaxScrollView>
+    <SafeAreaView style={styles.areaView}>
+      <ThemedText style={styles.pageTitle}>Stats</ThemedText>
+      <Listing dataType="stats" keyExtractor="id" renderItem={({ item }) => <TripStatListingElement item={item} />} />
+    </SafeAreaView>
   );
 }
 
+
+
 const styles = StyleSheet.create({
-  headerImage: {
-    color: "#808080",
-    bottom: -90,
-    left: -35,
-    position: "absolute",
+  areaView: {
+    padding: 20
   },
-  titleContainer: {
-    flexDirection: "row",
-    gap: 8,
+  pageTitle: {
+    padding: 20,
+    fontSize: 40,
+    fontStyle: "italic",
+    color: Colors.dark.tabIconDefault
   },
 });

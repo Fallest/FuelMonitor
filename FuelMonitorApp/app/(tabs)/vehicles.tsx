@@ -1,15 +1,13 @@
 import { StyleSheet } from "react-native";
 
-import PlacesListing from "@components/places/PlaceListing";
 import { ThemedText } from "@components/ThemedText";
-import { SafeAreaView } from "react-native-safe-area-context";
 import { Colors } from "@customTypes/Colors";
+import { SafeAreaView } from "react-native-safe-area-context";
 
-export default function PlacesMainScreen() {
+export default function VehiclesScreen() {
   return (
     <SafeAreaView style={styles.areaView}>
-      <ThemedText style={styles.pageTitle}>Places</ThemedText>
-      <PlacesListing />
+      <ThemedText style={styles.pageTitle}>Vehicles</ThemedText>
     </SafeAreaView>
   );
 }

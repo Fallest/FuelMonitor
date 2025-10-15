@@ -13,6 +13,8 @@ export const StorageKeyValues = {
   inspections: 'inspections'
 }
 
+export type StorageKeyValuesT = keyof typeof StorageKeyValues;
+
 export const loadAllTestData = () => {
   let {
     trips,
@@ -44,7 +46,7 @@ export const loadAllTestData = () => {
  * @param key Key of stored value
  * @returns Key's value if found
  */
-export const getData = (key: typeof StorageKeyValues[keyof typeof StorageKeyValues]) => {
+export const getData = (key: StorageKeyValuesT | any) => {
   let jsonValue: string;
 
   if (Platform.OS == 'web') jsonValue = localStorage.getItem(key);
