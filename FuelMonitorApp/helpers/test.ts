@@ -8061,7 +8061,7 @@ const tcondHelper = {
   "Sin tráfico": OTrafficConditions.NO_TRAFFIC,
   "Poco tráfico": OTrafficConditions.LOW_TRAFFIC,
   "Moderado": OTrafficConditions.HIGH_TRAFFIC,
-  "Densa": OTrafficConditions.DENSE_TRAFFIC,
+  "Denso": OTrafficConditions.DENSE_TRAFFIC,
 }
 
 export const readJsonImportFile = () => {

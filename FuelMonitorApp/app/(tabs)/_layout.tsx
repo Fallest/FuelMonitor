@@ -1,5 +1,5 @@
-import { Tabs } from "expo-router";
-import React from "react";
+import { router, Tabs } from "expo-router";
+import React, { useEffect } from "react";
 
 import { TabBarIcon } from "@components/navigation/TabBarIcon";
 import MaterialCommunityIcons from "@expo/vector-icons/MaterialCommunityIcons";
@@ -11,10 +11,24 @@ export default function TabLayout() {
       screenOptions={{
         tabBarActiveTintColor: Colors["dark"].tint,
         headerShown: false,
+        tabBarActiveBackgroundColor: "#333333",
+        animation: "shift"
       }}
     >
       <Tabs.Screen
         name="index"
+        options={{
+          title: "Home",
+          tabBarIcon: ({ color, focused }) => (
+            <TabBarIcon
+              name={focused ? "home" : "home-outline"}
+              color={color}
+            />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="stats"
         options={{
           title: "Stats",
           tabBarIcon: ({ color, focused }) => (
@@ -81,7 +95,7 @@ export default function TabLayout() {
       <Tabs.Screen
         name="configuration"
         options={{
-          title: "Configuration",
+          title: "Settings",
           tabBarIcon: ({ color, focused }) => (
             <TabBarIcon name={focused ? "settings" : "settings-outline"} color={color} />
           ),

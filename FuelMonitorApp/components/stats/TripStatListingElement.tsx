@@ -18,7 +18,6 @@ type TripStatListingElementProps = {
 export function TripStatListingElement(props: TripStatListingElementProps) {
   const { item } = props;
   const vehicleType = (getData(StorageKeyValues.vehicles) as Vehicle[]).find(vcl => vcl.licensePlate === item.vehicleId)?.type;
-
   return (
     <ThemedView
       style={styles.listItem}>

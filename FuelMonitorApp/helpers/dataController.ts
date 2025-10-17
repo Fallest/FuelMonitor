@@ -15,7 +15,7 @@ export const StorageKeyValues = {
 
 export type StorageKeyValuesT = keyof typeof StorageKeyValues;
 
-export const loadAllTestData = () => {
+export const loadAllTestData = (resetAndroidData?: boolean) => {
   let {
     trips,
     stats,
@@ -26,19 +26,21 @@ export const loadAllTestData = () => {
     vehicles,
   } = readJsonImportFile();
 
-  if (Platform.OS == "android" && SecureStore.getItem('testDataLoaded') == 'true') return;
+  if (Platform.OS == "android" && SecureStore.getItem('testDataLoaded') == 'true' && !resetAndroidData) return true;
 
   if (Platform.OS == "web") localStorage.clear();
 
-  storeTrips(trips);
-  storeTripStats(stats);
-  storeRefuels(refuels);
-  storeInspections(inspections);
-  storeRepairs(repairs);
-  storePlaces(places);
-  storeVehicles(vehicles);
+  storeTrips(trips, resetAndroidData);
+  storeTripStats(stats, resetAndroidData);
+  storeRefuels(refuels, resetAndroidData);
+  storeInspections(inspections, resetAndroidData);
+  storeRepairs(repairs, resetAndroidData);
+  storePlaces(places, resetAndroidData);
+  storeVehicles(vehicles, resetAndroidData);
 
   if (Platform.OS == "android") SecureStore.setItem('testDataLoaded', 'true');
+
+  return true;
 }
 
 /**
@@ -70,7 +72,8 @@ export const storeTrip = (trip: Trip) => {
   Platform.OS == 'web' ? localStorage.setItem('trips', storedTrips) : SecureStore.setItem('trips', storedTrips)
 };
 
-export const storeTrips = async (trips: Trip[]) => {
+export const storeTrips = async (trips: Trip[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("trips", "");
   trips.length > 0 ? trips.forEach(t => storeTrip(t)) : console.log("No trips found in the array")
 }
 /**
@@ -88,7 +91,8 @@ export const storeVehicle = (vehicle: Vehicle) => {
   Platform.OS == 'web' ? localStorage.setItem('vehicles', storedVehicles) : SecureStore.setItem('vehicles', storedVehicles)
 };
 
-export const storeVehicles = async (vehicles: Vehicle[]) => {
+export const storeVehicles = async (vehicles: Vehicle[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("vehicles", "");
   vehicles.length > 0 ? vehicles.forEach(t => storeVehicle(t)) : console.log("No vehicles found in the array")
 }
 
@@ -107,7 +111,8 @@ export const storeTripStat = (stats: TripStats) => {
   Platform.OS == 'web' ? localStorage.setItem('stats', storedTripStatss) : SecureStore.setItem('stats', storedTripStatss)
 };
 
-export const storeTripStats = async (stats: TripStats[]) => {
+export const storeTripStats = async (stats: TripStats[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("stats", "");
   stats.length > 0 ? stats.forEach(t => storeTripStat(t)) : console.log("No stats found in the array")
 }
 
@@ -126,7 +131,8 @@ export const storeRepair = (repair: Repair) => {
   Platform.OS == 'web' ? localStorage.setItem('repairs', storedRepairs) : SecureStore.setItem('repairs', storedRepairs)
 };
 
-export const storeRepairs = async (repairs: Repair[]) => {
+export const storeRepairs = async (repairs: Repair[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("repairs", "");
   repairs.length > 0 ? repairs.forEach(t => storeRepair(t)) : console.log("No repairs found in the array")
 }
 
@@ -145,7 +151,8 @@ export const storeRefuel = (refuel: Refuel) => {
   Platform.OS == 'web' ? localStorage.setItem('refuels', storedRefuels) : SecureStore.setItem('refuels', storedRefuels)
 };
 
-export const storeRefuels = async (refuels: Refuel[]) => {
+export const storeRefuels = async (refuels: Refuel[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("refuels", "");
   refuels.length > 0 ? refuels.forEach(t => storeRefuel(t)) : console.log("No refuels found in the array")
 }
 
@@ -164,7 +171,8 @@ export const storePlace = (place: Place) => {
   Platform.OS == 'web' ? localStorage.setItem('places', storedPlaces) : SecureStore.setItem('places', storedPlaces)
 };
 
-export const storePlaces = async (places: Place[]) => {
+export const storePlaces = async (places: Place[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("places", "");
   places.length > 0 ? places.forEach(t => storePlace(t)) : console.log("No places found in the array")
 }
 
@@ -183,6 +191,7 @@ export const storeInspection = (inspection: Inspection) => {
   Platform.OS == 'web' ? localStorage.setItem('inspections', storedInspections) : SecureStore.setItem('inspections', storedInspections)
 };
 
-export const storeInspections = async (inspections: Inspection[]) => {
+export const storeInspections = async (inspections: Inspection[], resetAndroidData: boolean) => {
+  if (resetAndroidData && Platform.OS === "android") SecureStore.setItem("inspections", "");
   inspections.length > 0 ? inspections.forEach(t => storeInspection(t)) : console.log("No inspections found in the array")
 }

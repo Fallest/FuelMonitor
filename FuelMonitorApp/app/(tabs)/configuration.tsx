@@ -7,7 +7,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 export default function ConfigurationScreen() {
   return (
     <SafeAreaView style={styles.areaView}>
-      <ThemedText style={styles.pageTitle}>Stats</ThemedText>
+      <ThemedText style={styles.pageTitle}>Configuration</ThemedText>
     </SafeAreaView>
   );
 }
