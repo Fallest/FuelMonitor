@@ -54,7 +54,7 @@ export type Trip = {
   tripTo: string;
   distance: number;
   time: number;
-  date: string;
+  date: Date;
   fuelRemaining: number;
   driving: DrivingType;
   trafficConditions: TrafficConditions;

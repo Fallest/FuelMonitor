@@ -19,3 +19,10 @@ export const trafficColorMatch = (trafficCond: TrafficConditions) => {
   if (trafficCond == "LOW_TRAFFIC") return Colors.dark.warning;
   return Colors.dark.success;
 }
+
+export const fuelLevelColorMatch = (fuelLevel: number) => {
+  if (fuelLevel <= 0.15) return Colors.dark.critical;
+  if (fuelLevel <= 0.25) return Colors.dark.error;
+  if (fuelLevel <= 0.5) return Colors.dark.warning;
+  return Colors.dark.success;
+}

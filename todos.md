@@ -1,6 +1,9 @@
 ### Aditions:
- - Add mechanics table to upgrade repairs and inspection cost analysis.
- - Create view for stats (TRIP and VEHICLE).
+ - Sorting on listings
+ - Currency setting
+ - Geotracking and timing to create new trips (LordGarcia21's idea on Twitch)
  - Documentation for imports.
- - Tracking con geolocalización y cronómetro al iniciar y terminar los trayectos. Selección de Vehículo al iniciarlo, etc etc (idea por LordGarcia21)
- - Añadir ajuste para definir moneda
+
+### Data fixes
+ - Trip > Load: Change to kg. Modify data display.
+ - Add Avg Load to TripStat. Modify data display.

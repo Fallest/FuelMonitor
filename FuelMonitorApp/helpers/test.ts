@@ -8073,16 +8073,22 @@ export const readJsonImportFile = () => {
     zoom: Number.parseInt(pl.zoom)
   } as Place));
   const vehicles = jsonData["vehicles"].map(v => ({ ...v, odometer: Number.parseInt(v.odometer) } as Vehicle));
-  const trips = jsonData["trips"].map((t, i) => ({
-    ...t,
-    id: i,
-    vehicleId: "1391KCH",
-    distance: Number.parseFloat(t.distance),
-    time: Number.parseFloat(t.time),
-    fuelRemaining: Number.parseFloat(t.fuelRemaining),
-    driving: drivingTypeHelper[t.driving],
-    trafficConditions: tcondHelper[t.trafficConditions]
-  } as Trip));
+
+  const trips = jsonData["trips"].map((t, i) => {
+    let tripDateSplit = t.date.split("/").map(num => parseInt(num));
+
+    return ({
+      ...t,
+      id: i,
+      date: new Date(tripDateSplit[2], tripDateSplit[1] - 1, tripDateSplit[0]),  // Date info is not available in the export
+      vehicleId: "1391KCH",
+      distance: Number.parseFloat(t.distance),
+      time: Number.parseFloat(t.time),
+      fuelRemaining: Number.parseFloat(t.fuelRemaining),
+      driving: drivingTypeHelper[t.driving],
+      trafficConditions: tcondHelper[t.trafficConditions]
+    } as Trip)
+  });
   const stats = jsonData["stats"].map((st, i) => ({
     ...st,
     id: i,

@@ -25,9 +25,9 @@ export const Colors = {
     tabIconSelected: tintColorDark,
     lightBackground: "#353636",
     success: "#8bff74ff",
-    warning: "#ffd92fff",
+    warning: "#fcff48ff",
     error: "#ee7716ff",
-    critical: "#d43b3bff",
+    critical: "#ff0000ff",
     button: {
       default: "#ECEDEE",
       pressed: "#a0a0a0ff",
