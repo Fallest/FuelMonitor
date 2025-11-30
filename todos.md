@@ -1,4 +1,5 @@
 ### Aditions:
+ - Refuels listing
  - Sorting on listings
  - Currency setting
  - Geotracking and timing to create new trips (LordGarcia21's idea on Twitch)

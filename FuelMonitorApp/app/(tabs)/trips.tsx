@@ -4,7 +4,7 @@ import { ThemedText } from "@components/ThemedText";
 import { Colors } from "@customTypes/Colors";
 import { SafeAreaView } from "react-native-safe-area-context";
 import Listing from "@components/listings/Listing";
-import { TripListElement } from "@components/trips/TripListElement";
+import { TripListingElement } from "@components/trips/TripListingElement";
 
 export default function TripsScreen() {
   return (
@@ -14,7 +14,7 @@ export default function TripsScreen() {
       <Listing
         dataType="trips"
         keyExtractor="id"
-        renderItem={({ item }) => <TripListElement item={item} />}
+        renderItem={({ item }) => <TripListingElement item={item} />}
       />
     </SafeAreaView>
   );

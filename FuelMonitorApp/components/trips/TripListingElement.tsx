@@ -15,7 +15,7 @@ type TripListingElementProps = {
   item: Trip;
 }
 
-export function TripListElement(props: TripListingElementProps) {
+export function TripListingElement(props: TripListingElementProps) {
   const { item } = props;
   const vehicleType = (getData(StorageKeyValues.vehicles) as Vehicle[]).find(vcl => vcl.licensePlate === item.vehicleId)?.type;
 
