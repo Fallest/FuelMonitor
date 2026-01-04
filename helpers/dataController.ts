@@ -1,5 +1,5 @@
 import { Platform } from "react-native";
-import { Inspection, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "../customTypes/types";
+import { Inspection, Oferta, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "../customTypes/types";
 import { readJsonImportFile } from "./test";
 import * as SecureStore from 'expo-secure-store';
 
@@ -23,7 +23,7 @@ export const loadAllTestData = (resetAndroidData?: boolean) => {
     inspections,
     repairs,
     places,
-    vehicles,
+    vehicles
   } = readJsonImportFile();
 
   if (Platform.OS == "android" && SecureStore.getItem('testDataLoaded') == 'true' && !resetAndroidData) return true;

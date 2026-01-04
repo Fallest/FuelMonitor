@@ -49,12 +49,12 @@ export type Vehicle = {
 
 export type Trip = {
   id: number;
-  vehicle: Vehicle;
-  tripFrom: Place;
-  tripTo: Place;
+  vehicleId: string;
+  tripFrom: string;
+  tripTo: string;
   distance: number;
   time: number;
-  date: string;
+  date: Date;
   fuelRemaining: number;
   driving: DrivingType;
   trafficConditions: TrafficConditions;
@@ -65,15 +65,15 @@ export type Trip = {
 
 export type TripStats = {
   id: number;
-  vehicle: Vehicle;
-  tripFrom: Place;
-  tripTo: Place;
+  vehicleId: string;
+  tripFrom: string;
+  tripTo: string;
   route: string;
   distance: number;
   timesTraveled: number;
   avgTime: number;
   avgCost: number;
-  avgTraffic: number;
+  avgTraffic: TrafficConditions;
 }
 
 export type Repair = {
@@ -81,35 +81,47 @@ export type Repair = {
   date: string;
   cost: number;
   totalKmsAtRepair: number;
-  vehicle: Vehicle;
+  vehicleId: string;
   notes?: string;
 }
 
 export type Inspection = {
   id: number;
   date: string;
-  vehicle: Vehicle;
+  vehicleId: string;
   notes?: string;
 }
 
 export type Refuel = {
   id: number;
-  date: number;
+  date: string;
   cost: number;
   liters: number;
   fuelRemaining: number;
   totalKmsAtRefuel: number;
-  vehicle: Vehicle;
+  vehicleId: string;
 }
 
 export type VehicleStats = {
-  vehicle: Vehicle;
-  repairs: Repair[];
-  inspections: Inspection[];
-  refuels: Refuel[];
+  vehicleId: string;
+  repairIds: string[];
+  inspectionIds: string[];
+  refuelIds: string[];
   expectedMaxAutonomy: number;
   expectedAvgCostPerKm: number;
   expectedAvgFuelConsumptionPerKm: number;
+}
+
+export type Oferta = {
+  idOferta: string;
+  puesto: string;
+  municipio: string;
+  salario: number;
+  jornada: string;
+  textoLibreDifusion: string;
+  categoria: string;
+  subcategoria: string;
+  ocupacionPrincipal: string;
 }
 
 // Types for the import helpers
@@ -121,4 +133,5 @@ export type ImportObject = {
   repairs?: Repair[];
   places?: Place[];
   vehicles?: Vehicle[];
+  ofertas?: Oferta[];
 }
