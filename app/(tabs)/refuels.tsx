@@ -11,7 +11,7 @@ export default function RefuelsScreen() {
     <SafeAreaView style={styles.areaView}>
       <ThemedText style={styles.pageTitle}>Refuels</ThemedText>
       <Listing
-        dataType="vehicles"
+        dataType="refuels"
         keyExtractor="id"
         renderItem={({ item }) => <RefuelListingElement item={item} />}
       />

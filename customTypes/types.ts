@@ -94,12 +94,13 @@ export type Inspection = {
 
 export type Refuel = {
   id: number;
-  date: string;
+  date: Date;
   cost: number;
   liters: number;
   fuelRemaining: number;
   totalKmsAtRefuel: number;
   vehicleId: string;
+  placeId?: string;
 }
 
 export type VehicleStats = {
@@ -112,18 +113,6 @@ export type VehicleStats = {
   expectedAvgFuelConsumptionPerKm: number;
 }
 
-export type Oferta = {
-  idOferta: string;
-  puesto: string;
-  municipio: string;
-  salario: number;
-  jornada: string;
-  textoLibreDifusion: string;
-  categoria: string;
-  subcategoria: string;
-  ocupacionPrincipal: string;
-}
-
 // Types for the import helpers
 export type ImportObject = {
   trips?: Trip[];
@@ -133,5 +122,4 @@ export type ImportObject = {
   repairs?: Repair[];
   places?: Place[];
   vehicles?: Vehicle[];
-  ofertas?: Oferta[];
 }

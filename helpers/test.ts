@@ -8099,15 +8099,20 @@ export const readJsonImportFile = () => {
     avgCost: Number.parseFloat(st.avgCost),
     avgTraffic: tcondHelper[st.avgTraffic]
   } as TripStats));
-  const refuels = jsonData["refuels"].map((rf, i) => ({
-    ...rf,
-    id: i,
-    cost: Number.parseFloat(rf.cost),
-    liters: Number.parseFloat(rf.liters),
-    fuelRemaining: Number.parseInt(rf.fuelRemaining.split("/")[0]) / Number.parseInt(rf.fuelRemaining.split("/")[1]),
-    totalKmsAtRefuel: Number.parseFloat(rf.totalKmsAtRefuel),
-    vehicleId: "1391KCH"
-  } as Refuel));
+  const refuels = jsonData["refuels"].map((rf, i) => {
+    let rfDateSplit = rf.date.split("/").map(num => parseInt(num));
+
+    return ({
+      ...rf,
+      id: i,
+      date: new Date(rfDateSplit[2], rfDateSplit[1] - 1, rfDateSplit[0]),
+      cost: Number.parseFloat(rf.cost),
+      liters: Number.parseFloat(rf.liters),
+      fuelRemaining: Number.parseInt(rf.fuelRemaining.split("/")[0]) / Number.parseInt(rf.fuelRemaining.split("/")[1]),
+      totalKmsAtRefuel: Number.parseFloat(rf.totalKmsAtRefuel),
+      vehicleId: "1391KCH"
+    } as Refuel);
+  });
   const inspections = jsonData["inspections"].map((is, i) => ({
     ...is,
     id: i,

@@ -1,5 +1,5 @@
 import { Platform } from "react-native";
-import { Inspection, Oferta, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "../customTypes/types";
+import { Inspection, Place, Refuel, Repair, Trip, TripStats, Vehicle } from "../customTypes/types";
 import { readJsonImportFile } from "./test";
 import * as SecureStore from 'expo-secure-store';
 
