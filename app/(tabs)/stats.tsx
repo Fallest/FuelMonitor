@@ -10,10 +10,12 @@ import { Colors } from "@customTypes/Colors";
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { useEffect, useState } from "react";
 import { Grid, Row } from "react-native-easy-grid";
-import { Searchbar } from 'react-native-paper';
+import { ActivityIndicator, Searchbar } from 'react-native-paper';
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function StatsScreen() {
+  const [isLoading, setIsLoading] = useState(true);
+  const [changeLoadState, setChangeLoadState] = useState(false);
   const [modalVisible, setModalVisible] = useState(false);
   const [fromSearch, setFromSearch] = useState("");
   const [toSearch, setToSearch] = useState("");
@@ -30,6 +32,10 @@ export default function StatsScreen() {
   });
 
   useEffect(() => {
+    setIsLoading(false);
+  }, []);
+
+  useEffect(() => {
     setFilters({
       operand: "AND",
       filters: [
@@ -42,6 +48,8 @@ export default function StatsScreen() {
   return (
     <SafeAreaView style={styles.areaView}>
       <ThemedText style={styles.pageTitle}>Stats</ThemedText>
+
+      {isLoading && <ActivityIndicator size="large" color={Colors.dark.icon} />}
 
       <SlideUpModal
         visible={modalVisible}
