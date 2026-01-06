@@ -5,11 +5,15 @@ import { FlatList, ListRenderItem } from "react-native";
 
 export type ListingFilterType = { filters: Array<{ valueKey: string, value: string | number }>, operand: "AND" | "OR" }
 
+export type ListingOrderByType = { key: string, direction: "asc" | "desc" }
+
+
 type ListingProps = {
   dataType: StorageKeyValuesT;
   keyExtractor: "id" | "name" | "licensePlate" | "index";
   renderItem: ListRenderItem<any>;
   filter?: ListingFilterType;
+  orderBy?: ListingOrderByType;
 }
 
 function FilterData(filterObj: ListingFilterType, data: any[]) {
@@ -36,6 +40,17 @@ function FilterData(filterObj: ListingFilterType, data: any[]) {
   return result;
 }
 
+function OrderData(data: any[], orderBy: ListingOrderByType) {
+  return data.sort((a, b) => {
+    const valueA = a[orderBy.key];
+    const valueB = b[orderBy.key];
+    if (valueA < valueB) return orderBy.direction === "asc" ? -1 : 1;
+    if (valueA > valueB) return orderBy.direction === "asc" ? 1 : -1;
+    return 0;
+  });
+}
+
+
 export default function Listing(props: ListingProps) {
   const [items, setItems] = useState<Place[] | TripStats[] | Vehicle[] | Trip[] | Refuel[] | Inspection[]>([]);
 
@@ -46,11 +61,14 @@ export default function Listing(props: ListingProps) {
       if (props.filter) {
         result = FilterData(props.filter, result);
       }
+      if (props.orderBy) {
+        result = OrderData(result, props.orderBy);
+      }
 
       setItems(result);
     }
     setup();
-  }, [props.filter]);
+  }, [props.filter, props.orderBy]);
 
   return (
     <FlatList

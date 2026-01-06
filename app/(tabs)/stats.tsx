@@ -1,6 +1,7 @@
 import { StyleSheet, TouchableHighlight } from "react-native";
 
-import Listing, { ListingFilterType } from "@components/listings/Listing";
+import FontAwesome from '@expo/vector-icons/FontAwesome';
+import Listing, { ListingFilterType, ListingOrderByType } from "@components/listings/Listing";
 import SlideUpModal from "@components/SlideUpModal";
 import { TripStatListingElement } from "@components/stats/TripStatListingElement";
 import { ThemedText } from "@components/ThemedText";
@@ -22,7 +23,11 @@ export default function StatsScreen() {
       { valueKey: "tripFrom", value: fromSearch },
       { valueKey: "tripTo", value: toSearch }
     ]
-  })
+  });
+  const [orderBy, setOrderBy] = useState<ListingOrderByType>({
+    key: "timesTraveled",
+    direction: "desc"
+  });
 
   useEffect(() => {
     setFilters({
@@ -78,11 +83,24 @@ export default function StatsScreen() {
       >
         <MaterialIcons name="filter-alt" size={24} color={Colors.dark.background} />
       </TouchableHighlight>
+
+      <TouchableHighlight
+        style={{ ...styles.button, bottom: 130 }}
+        onPress={() => setOrderBy(prev => ({
+          ...prev,
+          direction: prev.direction === "asc" ? "desc" : "asc"
+        }))}
+        underlayColor={Colors.dark.button.pressed}
+      >
+        <FontAwesome name={`sort-${orderBy.direction}`} size={24} color={Colors.dark.background} />
+      </TouchableHighlight>
+
       <Listing
         dataType="stats"
         keyExtractor="id"
         renderItem={({ item }) => <TripStatListingElement item={item} />}
         filter={listingFilters}
+        orderBy={orderBy}
       />
     </SafeAreaView >
   );
@@ -105,6 +123,10 @@ const styles = StyleSheet.create({
     position: "absolute",
     bottom: 70,
     right: 10,
+    width: 50,
+    height: 50,
+    alignItems: "center",
+    justifyContent: "center",
     zIndex: 2,
   },
 

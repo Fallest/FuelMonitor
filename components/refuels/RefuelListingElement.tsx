@@ -4,7 +4,6 @@ import { ThemedText } from "@components/ThemedText";
 import { ThemedView } from "@components/ThemedView";
 import { Colors } from "@customTypes/Colors";
 import { Refuel, Vehicle } from "@customTypes/types";
-import MaterialIcons from "@expo/vector-icons/MaterialIcons";
 import { Col, Grid, Row } from "react-native-easy-grid";
 import { getData, StorageKeyValues } from "@helpers/dataController";
 import FontAwesome5 from "@expo/vector-icons/FontAwesome5";
