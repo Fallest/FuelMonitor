@@ -7,6 +7,7 @@ import 'react-native-reanimated';
 
 import { loadAllTestData } from '@helpers/dataController';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { Portal } from 'react-native-paper';
 
 // Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
@@ -32,10 +33,12 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={DarkTheme}>
       <SafeAreaProvider>
-        <Stack>
-          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-          <Stack.Screen name="+not-found" />
-        </Stack>
+        <Portal.Host>
+          <Stack>
+            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+            <Stack.Screen name="+not-found" />
+          </Stack>
+        </Portal.Host>
       </SafeAreaProvider>
     </ThemeProvider>
   );

@@ -10,7 +10,8 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function StatsScreen() {
   const [isLoading, setIsLoading] = useState(true);
-  const [collapsibleOpen, setCollapsibleOpen] = useState(false);
+  const [orderByCollapsibleOpen, setOrderByCollapsibleOpen] = useState(false);
+  const [searchCollapsibleOpen, setSearchCollapsibleOpen] = useState(false);
   const [orderBy, setOrderBy] = useState<ListingOrderByType>({
     key: "timesTraveled",
     direction: "desc"
@@ -24,57 +25,106 @@ export default function StatsScreen() {
     <PaperProvider>
       <SafeAreaView style={styles.areaView}>
         <ThemedText style={styles.pageTitle}>Stats</ThemedText>
+        {orderBy && (
+          <ThemedText style={styles.orderByLabel}>
+            Ordered by: {orderBy.key} ({orderBy.direction})
+          </ThemedText>
+        )}
 
         {isLoading && <ActivityIndicator size="large" color={Colors.dark.icon} />}
 
         <Portal>
           <FAB.Group
-            open={collapsibleOpen}
-            visible
-            icon={collapsibleOpen ? 'chevron-down' : 'magnify'}
-            fabStyle={{ backgroundColor: Colors.dark.button.default }}
+            open={searchCollapsibleOpen}
+            visible={!orderByCollapsibleOpen}
+            backdropColor="transparent"
+            icon={searchCollapsibleOpen ? 'chevron-down' : 'magnify'}
+            fabStyle={styles.borderedButton}
+            label={searchCollapsibleOpen ? "Search" : undefined}
             actions={[
               {
                 icon: 'ray-start',
                 label: 'By Origin',
-                containerStyle: { backgroundColor: Colors.dark.button.default },
+                containerStyle: styles.borderedButton,
                 labelStyle: { color: Colors.dark.background },
-                style: { backgroundColor: Colors.dark.button.default },
+                style: styles.borderedButton,
                 onPress: () => console.log('Pressed add'),
               },
               {
                 icon: 'ray-end',
                 label: 'By Destiny',
-                containerStyle: { backgroundColor: Colors.dark.button.default },
+                containerStyle: styles.borderedButton,
                 labelStyle: { color: Colors.dark.background },
-                style: { backgroundColor: Colors.dark.button.default },
+                style: styles.borderedButton,
                 onPress: () => console.log('Pressed star'),
 
               },
               {
                 icon: 'routes',
                 label: 'By Route',
-                containerStyle: { backgroundColor: Colors.dark.button.default },
+                containerStyle: styles.borderedButton,
                 labelStyle: { color: Colors.dark.background },
-                style: { backgroundColor: Colors.dark.button.default },
+                style: styles.borderedButton,
                 onPress: () => console.log('Pressed email'),
               },
               {
                 icon: 'car',
                 label: 'By Vehicle',
-                containerStyle: { backgroundColor: Colors.dark.button.default },
+                containerStyle: styles.borderedButton,
                 labelStyle: { color: Colors.dark.background },
-                style: { backgroundColor: Colors.dark.button.default },
+                style: styles.borderedButton,
                 onPress: () => console.log('Pressed notifications'),
               },
             ]}
-            onStateChange={({ open }) => setCollapsibleOpen(open)}
-            onPress={() => {
-              if (collapsibleOpen) {
-                // do something if the speed dial is open
-              }
-            }}
+            onStateChange={({ open }) => setSearchCollapsibleOpen(open)}
           />
+
+          <FAB.Group
+            open={orderByCollapsibleOpen}
+            style={{ position: "absolute", bottom: "10%" }}
+            visible={!searchCollapsibleOpen}
+            backdropColor="transparent"
+            icon={orderByCollapsibleOpen ? 'chevron-down' : 'order-alphabetical-ascending'}
+            fabStyle={styles.borderedButton}
+            label={orderByCollapsibleOpen ? "Order by" : undefined}
+            actions={[
+              {
+                icon: 'map-marker-distance',
+                label: `By Avg Distance ${orderBy.key === "distance" ? (orderBy.direction === "desc" ? "(desc)" : "(asc)") : ""}`,
+                containerStyle: styles.borderedButton,
+                labelStyle: { color: orderBy.key === "distance" ? Colors.dark.background : Colors.dark.tabIconDefault },
+                style: styles.borderedButton,
+                onPress: () => setOrderBy({ key: "distance", direction: orderBy.key === "distance" && orderBy.direction === "desc" ? "asc" : "desc" }),
+              },
+              {
+                icon: 'counter',
+                label: `By Times traveled ${orderBy.key === "timesTraveled" ? (orderBy.direction === "desc" ? "(desc)" : "(asc)") : ""}`,
+                containerStyle: styles.borderedButton,
+                labelStyle: { color: orderBy.key === "timesTraveled" ? Colors.dark.background : Colors.dark.tabIconDefault },
+                style: styles.borderedButton,
+                onPress: () => setOrderBy({ key: "timesTraveled", direction: orderBy.key === "timesTraveled" && orderBy.direction === "desc" ? "asc" : "desc" }),
+
+              },
+              {
+                icon: 'currency-eur',
+                label: `By Avg Cost ${orderBy.key === "avgCost" ? (orderBy.direction === "desc" ? "(desc)" : "(asc)") : ""}`,
+                containerStyle: styles.borderedButton,
+                labelStyle: { color: orderBy.key === "avgCost" ? Colors.dark.background : Colors.dark.tabIconDefault },
+                style: styles.borderedButton,
+                onPress: () => setOrderBy({ key: "avgCost", direction: orderBy.key === "avgCost" && orderBy.direction === "desc" ? "asc" : "desc" }),
+              },
+              {
+                icon: 'timer',
+                label: `By Avg Time ${orderBy.key === "avgTime" ? (orderBy.direction === "desc" ? "(desc)" : "(asc)") : ""}`,
+                containerStyle: styles.borderedButton,
+                labelStyle: { color: orderBy.key === "avgTime" ? Colors.dark.background : Colors.dark.tabIconDefault },
+                style: styles.borderedButton,
+                onPress: () => setOrderBy({ key: "avgTime", direction: orderBy.key === "avgTime" && orderBy.direction === "desc" ? "asc" : "desc" }),
+              },
+            ]}
+            onStateChange={({ open }) => setOrderByCollapsibleOpen(open)}
+          />
+
         </Portal>
 
         <Listing
@@ -100,22 +150,20 @@ const styles = StyleSheet.create({
     fontStyle: "italic",
     color: Colors.dark.tabIconDefault
   },
-  button: {
-    borderRadius: 30,
-    padding: 15,
-    backgroundColor: Colors.dark.button.default,
-    position: "absolute",
-    top: "90%",
-    right: 10,
-    width: 50,
-    height: 50,
-    alignItems: "center",
-    justifyContent: "center",
-    zIndex: 2,
-  },
-
   textInput: {
     width: "100%",
     backgroundColor: Colors.dark.lighterBackground,
+  },
+  borderedButton: {
+    borderWidth: 2,
+    borderColor: Colors.dark.lighterBackground,
+    backgroundColor: Colors.dark.button.default,
+  },
+  orderByLabel: {
+    fontSize: 14,
+    fontStyle: "italic",
+    color: Colors.dark.tabIconDefault,
+    marginBottom: 10,
+    alignSelf: "center"
   }
 });
