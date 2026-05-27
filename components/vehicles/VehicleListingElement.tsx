@@ -16,7 +16,7 @@ type VehicleListingElementProps = {
 
 export function VehicleListingElement(props: VehicleListingElementProps) {
   const { item } = props;
-  const fuelRemaining = (getData(StorageKeyValues.trips) as Trip[]).findLast(trip => trip.vehicleId === item.licensePlate)?.fuelRemaining;
+  const fuelRemaining = (getData(StorageKeyValues.trips) as Trip[]).findLast(trip => trip.vehicleId === item.licensePlate)?.fuelRemaining || 0;
 
   return (
     <ThemedView
@@ -93,7 +93,8 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: 300,
     alignItems: "center",
-    alignSelf: "center"
+    alignSelf: "center",
+    color: Colors.dark.text
   },
   listItem: {
     flexDirection: "column",

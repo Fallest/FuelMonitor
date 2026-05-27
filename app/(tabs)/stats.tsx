@@ -44,7 +44,6 @@ export default function StatsScreen() {
           <FAB.Group
             visible
             open={orderByCollapsibleOpen}
-            style={{ position: "absolute", bottom: "10%" }}
             backdropColor="transparent"
             icon={orderByCollapsibleOpen ? 'chevron-down' : 'order-alphabetical-ascending'}
             fabStyle={styles.borderedButton}

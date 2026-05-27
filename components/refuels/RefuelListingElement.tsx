@@ -117,7 +117,8 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: 300,
     alignItems: "center",
-    alignSelf: "center"
+    alignSelf: "center",
+    color: Colors.dark.text
   },
   listItem: {
     flexDirection: "column",

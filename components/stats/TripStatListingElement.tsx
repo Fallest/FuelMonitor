@@ -30,10 +30,12 @@ export function TripStatListingElement(props: TripStatListingElementProps) {
           <MaterialDesignIcons name="ray-end" size={24} color={Colors.dark.icon} />
           <ThemedText type="title">{item.tripTo}</ThemedText>
         </Row>
-        <Row style={styles.rows}>
-          <FontAwesome5 name="route" size={20} color={Colors.dark.icon} />
-          <ThemedText type="subtitle">{item.route || "-"}</ThemedText>
-        </Row>
+        {item.route && (
+          <Row style={styles.rows}>
+            <FontAwesome5 name="route" size={20} color={Colors.dark.icon} />
+            <ThemedText type="subtitle">{item.route || "-"}</ThemedText>
+          </Row>
+        )}
 
         <Row style={{ paddingTop: 10, marginTop: 5, borderTopWidth: 1, borderTopColor: Colors.dark.icon }}>
           <Grid>
@@ -98,7 +100,8 @@ const styles = StyleSheet.create({
     fontSize: 13,
     fontWeight: 300,
     alignItems: "center",
-    alignSelf: "center"
+    alignSelf: "center",
+    color: Colors.dark.text
   },
   listItem: {
     flexDirection: "column",

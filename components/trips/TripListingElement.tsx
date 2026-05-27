@@ -32,8 +32,12 @@ export function TripListingElement(props: TripListingElementProps) {
           <ThemedText type="title">{item.tripTo}</ThemedText>
         </Row>
         <Row style={styles.rows}>
-          <FontAwesome5 name="route" size={20} color={Colors.dark.icon} />
-          <ThemedText type="subtitle">{item.route || "-"}</ThemedText>
+          {item.route && (
+            <>
+              <FontAwesome5 name="route" size={20} color={Colors.dark.icon} />
+              <ThemedText type="subtitle">{item.route || "-"}</ThemedText>
+            </>
+          )}
           <ThemedText type="subtitle" style={{ marginLeft: "auto" }}>
             {new Date(item.date).toLocaleDateString()}
           </ThemedText>
@@ -130,10 +134,11 @@ const styles = StyleSheet.create({
     alignItems: "center"
   },
   titleRow: {
-    fontSize: 15,
+    fontSize: 13,
     fontWeight: 300,
     alignItems: "center",
-    alignSelf: "center"
+    alignSelf: "center",
+    color: Colors.dark.text
   },
   listItem: {
     flexDirection: "column",
