@@ -4,12 +4,11 @@ import { ThemedText } from "@components/ThemedText";
 import { ThemedView } from "@components/ThemedView";
 import { Colors } from "@customTypes/Colors";
 import { TripStats, Vehicle } from "@customTypes/types";
-import FontAwesome5 from '@expo/vector-icons/FontAwesome5';
-import MaterialCommunityIcons from '@expo/vector-icons/MaterialCommunityIcons';
-import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import { numberToStopwatch, trafficColorMatch } from "@helpers/utils";
 import { Col, Grid, Row } from "react-native-easy-grid";
 import { getData, StorageKeyValues } from "@helpers/dataController";
+import FontAwesome5 from '@expo/vector-icons/FontAwesome5';
+import MaterialDesignIcons from "@react-native-vector-icons/material-design-icons";
 
 type TripStatListingElementProps = {
   item: TripStats;
@@ -18,16 +17,17 @@ type TripStatListingElementProps = {
 export function TripStatListingElement(props: TripStatListingElementProps) {
   const { item } = props;
   const vehicleType = (getData(StorageKeyValues.vehicles) as Vehicle[]).find(vcl => vcl.licensePlate === item.vehicleId)?.type;
+
   return (
     <ThemedView
       style={styles.listItem}>
       <Grid style={{ width: "100%" }}>
         <Row style={styles.rows}>
-          <MaterialIcons name="call-made" size={24} color={Colors.dark.icon} />
+          <MaterialDesignIcons name="ray-start" size={24} color={Colors.dark.icon} />
           <ThemedText type="title">{item.tripFrom}</ThemedText>
         </Row>
         <Row style={styles.rows}>
-          <MaterialIcons name="call-received" size={24} color={Colors.dark.icon} />
+          <MaterialDesignIcons name="ray-end" size={24} color={Colors.dark.icon} />
           <ThemedText type="title">{item.tripTo}</ThemedText>
         </Row>
         <Row style={styles.rows}>
@@ -40,7 +40,7 @@ export function TripStatListingElement(props: TripStatListingElementProps) {
             <Col style={styles.dataCol}>
               <Row><ThemedText style={styles.titleRow} type="subtitle">Avg distance</ThemedText></Row>
               <Row style={styles.dataRow}>
-                <MaterialCommunityIcons name="map-marker-distance" size={16} color={Colors.dark.icon} />
+                <MaterialDesignIcons name="map-marker-distance" size={16} color={Colors.dark.icon} />
                 <ThemedText type="defaultSemiBold">{item.distance} km</ThemedText>
               </Row>
               <Row><ThemedText style={styles.titleRow} type="subtitle">Avg Time</ThemedText></Row>
@@ -57,7 +57,7 @@ export function TripStatListingElement(props: TripStatListingElementProps) {
               </Row>
               <Row><ThemedText style={styles.titleRow} type="subtitle">Avg Traffic</ThemedText></Row>
               <Row style={styles.dataRow}>
-                <FontAwesome5 name="traffic-light" size={16} color={trafficColorMatch(item.avgTraffic)} />
+                <FontAwesome5 name="traffic-light" size={16} color={item.avgTraffic ? trafficColorMatch(item.avgTraffic) : Colors.dark.icon} />
                 <ThemedText type="defaultSemiBold">{item.avgTraffic?.charAt(0) + item.avgTraffic?.toLowerCase().replaceAll("_", " ").slice(1)}</ThemedText>
               </Row>
             </Col>
@@ -70,15 +70,15 @@ export function TripStatListingElement(props: TripStatListingElementProps) {
               </Row>
               <Row><ThemedText style={styles.titleRow} type="subtitle">Avg Cost</ThemedText></Row>
               <Row style={styles.dataRow}>
-                <MaterialIcons name="euro" size={20} color={Colors.dark.icon} />
+                <MaterialDesignIcons name="currency-eur" size={20} color={Colors.dark.icon} />
                 <ThemedText type="defaultSemiBold">{Math.round(item.avgCost * 100) / 100}€</ThemedText>
               </Row>
             </Col>
           </Grid>
         </Row>
       </Grid>
-    </ThemedView >
-  );
+    </ThemedView >)
+    ;
 }
 
 const styles = StyleSheet.create({

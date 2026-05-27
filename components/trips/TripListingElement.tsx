@@ -69,7 +69,7 @@ export function TripListingElement(props: TripListingElementProps) {
             <Col style={styles.dataCol}>
               <Row><ThemedText style={styles.titleRow} type="subtitle">Vehicle</ThemedText></Row>
               <Row style={styles.dataRow}>
-                <FontAwesome5 name={vehicleType.toLowerCase()} size={20} color={Colors.dark.icon} />
+                <FontAwesome5 name={vehicleType?.toLowerCase()} size={20} color={Colors.dark.icon} />
                 <ThemedText style={styles.text} type="defaultSemiBold">{item.vehicleId}</ThemedText>
               </Row>
               <Row><ThemedText style={styles.titleRow} type="subtitle">Driving Style</ThemedText></Row>

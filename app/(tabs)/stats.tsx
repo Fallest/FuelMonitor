@@ -5,17 +5,17 @@ import { TripStatListingElement } from "@components/stats/TripStatListingElement
 import { ThemedText } from "@components/ThemedText";
 import { Colors } from "@customTypes/Colors";
 import { useEffect, useState } from "react";
-import { ActivityIndicator, FAB, PaperProvider, Portal } from 'react-native-paper';
+import { ActivityIndicator, FAB, PaperProvider, Portal, Searchbar } from 'react-native-paper';
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function StatsScreen() {
   const [isLoading, setIsLoading] = useState(true);
   const [orderByCollapsibleOpen, setOrderByCollapsibleOpen] = useState(false);
-  const [searchCollapsibleOpen, setSearchCollapsibleOpen] = useState(false);
   const [orderBy, setOrderBy] = useState<ListingOrderByType>({
     key: "timesTraveled",
     direction: "desc"
   });
+  const [searchQuery, setSearchQuery] = useState("");
 
   useEffect(() => {
     setIsLoading(false);
@@ -31,58 +31,20 @@ export default function StatsScreen() {
           </ThemedText>
         )}
 
+        <Searchbar
+          placeholder="Search"
+          onChangeText={(text) => setSearchQuery(text)}
+          value={searchQuery}
+          style={{ marginBottom: 20, marginTop: 10, zIndex: 1 }}
+        />
+
         {isLoading && <ActivityIndicator size="large" color={Colors.dark.icon} />}
 
         <Portal>
           <FAB.Group
-            open={searchCollapsibleOpen}
-            visible={!orderByCollapsibleOpen}
-            backdropColor="transparent"
-            icon={searchCollapsibleOpen ? 'chevron-down' : 'magnify'}
-            fabStyle={styles.borderedButton}
-            label={searchCollapsibleOpen ? "Search" : undefined}
-            actions={[
-              {
-                icon: 'ray-start',
-                label: 'By Origin',
-                containerStyle: styles.borderedButton,
-                labelStyle: { color: Colors.dark.background },
-                style: styles.borderedButton,
-                onPress: () => console.log('Pressed add'),
-              },
-              {
-                icon: 'ray-end',
-                label: 'By Destiny',
-                containerStyle: styles.borderedButton,
-                labelStyle: { color: Colors.dark.background },
-                style: styles.borderedButton,
-                onPress: () => console.log('Pressed star'),
-
-              },
-              {
-                icon: 'routes',
-                label: 'By Route',
-                containerStyle: styles.borderedButton,
-                labelStyle: { color: Colors.dark.background },
-                style: styles.borderedButton,
-                onPress: () => console.log('Pressed email'),
-              },
-              {
-                icon: 'car',
-                label: 'By Vehicle',
-                containerStyle: styles.borderedButton,
-                labelStyle: { color: Colors.dark.background },
-                style: styles.borderedButton,
-                onPress: () => console.log('Pressed notifications'),
-              },
-            ]}
-            onStateChange={({ open }) => setSearchCollapsibleOpen(open)}
-          />
-
-          <FAB.Group
+            visible
             open={orderByCollapsibleOpen}
             style={{ position: "absolute", bottom: "10%" }}
-            visible={!searchCollapsibleOpen}
             backdropColor="transparent"
             icon={orderByCollapsibleOpen ? 'chevron-down' : 'order-alphabetical-ascending'}
             fabStyle={styles.borderedButton}
@@ -124,7 +86,6 @@ export default function StatsScreen() {
             ]}
             onStateChange={({ open }) => setOrderByCollapsibleOpen(open)}
           />
-
         </Portal>
 
         <Listing
@@ -132,6 +93,7 @@ export default function StatsScreen() {
           keyExtractor="id"
           renderItem={({ item }) => <TripStatListingElement item={item} />}
           orderBy={orderBy}
+          filter={searchQuery ? { operand: "OR", filters: [{ valueKey: "tripFrom", value: searchQuery }, { valueKey: "tripTo", value: searchQuery }, { valueKey: "route", value: searchQuery }, { valueKey: "vehicleId", value: searchQuery }] } : undefined}
         />
       </SafeAreaView >
     </PaperProvider>

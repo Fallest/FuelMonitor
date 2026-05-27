@@ -1,7 +1,9 @@
+import { Colors } from "@customTypes/Colors";
 import { Inspection, Place, Refuel, Trip, TripStats, Vehicle } from "@customTypes/types";
 import { StorageKeyValuesT, getData } from "@helpers/dataController";
 import { useEffect, useState } from "react";
 import { FlatList, ListRenderItem } from "react-native";
+import { ActivityIndicator } from "react-native-paper";
 
 export type ListingFilterType = { filters: Array<{ valueKey: string, value: string | number }>, operand: "AND" | "OR" }
 
@@ -17,7 +19,7 @@ type ListingProps = {
 }
 
 function FilterData(filterObj: ListingFilterType, data: any[]) {
-  let result = [];
+  let result: any[] = [];
 
   if (filterObj.operand == "OR") {
     filterObj.filters.forEach(filter => {
@@ -53,6 +55,12 @@ function OrderData(data: any[], orderBy: ListingOrderByType) {
 
 export default function Listing(props: ListingProps) {
   const [items, setItems] = useState<Place[] | TripStats[] | Vehicle[] | Trip[] | Refuel[] | Inspection[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    setIsLoading(true);
+    setTimeout(() => setIsLoading(false), 300);
+  }, [props.filter, props.orderBy]);
 
   useEffect(() => {
     async function setup() {
@@ -70,7 +78,7 @@ export default function Listing(props: ListingProps) {
     setup();
   }, [props.filter, props.orderBy]);
 
-  return (
+  return isLoading ? <ActivityIndicator size="large" color={Colors.dark.icon} /> : (
     <FlatList
       data={items as any}
       renderItem={props.renderItem}
