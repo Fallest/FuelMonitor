@@ -1,14 +1,13 @@
 ### Aditions:
- - Better logic on filters (permit multiple criteria)
- - Better sorting on component (permit sorting on the required key)
- - Implement filters on all screens
- - Implement sorting on all screens
+ - Implement sorting on all screens (refuels remainng, I don't think vehicles needs it)
  - Details screen for every type of data
- - Option to edit and remove the data from te details screen
- - Currency setting
- - Geotracking and timing to create new trips (LordGarcia21's idea on Twitch)
+ - Add screen
+ - Edit screen
+ - Delete Trip, Places, Refuels and Vehicles (maybe use a selection kinda thing? Long pressing? And add a "Select all" or "Delete" settings while long pressing. Also a "Share" button that shares the json or some kinda text? Like "I made these trips!: From here to there, time blablabla etc)
+ - Currency setting (for users all around the world)
+ - Geotracking and timing to create new trips (LordGarcia21's idea on Twitch) (this shit's gonna be hard, cause I wanna use OpenMaps. this could open the door to get avg speed and a lot more data for the user to analyze)
  - Documentation for imports.
- - On each listing settings, add the ability to decide which data you want to see
+ - Document all functions and comps
 
 ### Data fixes
  - Trip > Load: Change to kg. Modify data display.
