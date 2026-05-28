@@ -80,6 +80,7 @@ export default function Listing(props: ListingProps) {
 
   return isLoading ? <ActivityIndicator size="large" color={Colors.dark.icon} /> : (
     <FlatList
+      key={`listing-${props.dataType}`}
       data={items as any}
       renderItem={props.renderItem}
       keyExtractor={(item, index) => item[props.keyExtractor] || index.toString()}

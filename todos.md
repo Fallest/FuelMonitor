@@ -1,5 +1,4 @@
 ### Aditions:
- - Implement sorting on all screens (refuels remainng, I don't think vehicles needs it)
  - Details screen for every type of data
  - Add screen
  - Edit screen

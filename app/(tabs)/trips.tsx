@@ -9,17 +9,12 @@ import { useEffect, useState } from "react";
 import { ActivityIndicator, FAB, PaperProvider, Portal, Searchbar } from "react-native-paper";
 
 export default function TripsScreen() {
-  const [isLoading, setIsLoading] = useState(true);
   const [orderByCollapsibleOpen, setOrderByCollapsibleOpen] = useState(false);
   const [orderBy, setOrderBy] = useState<ListingOrderByType>({
     key: "date",
     direction: "desc"
   });
   const [searchQuery, setSearchQuery] = useState("");
-
-  useEffect(() => {
-    setIsLoading(false);
-  }, []);
 
   return (
     <PaperProvider>
@@ -38,8 +33,6 @@ export default function TripsScreen() {
           value={searchQuery}
           style={{ marginBottom: 20, marginTop: 10, zIndex: 1 }}
         />
-
-        {isLoading && <ActivityIndicator size="large" color={Colors.dark.icon} />}
 
         <Portal>
           <FAB.Group

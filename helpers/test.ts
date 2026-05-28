@@ -1752,8 +1752,8 @@ const jsonData = {
       "notes": "SE-30 > Mérida",
       "distance": "17.8",
       "time": "17.8",
-      "date": "1",
-      "fuelRemaining": "19",
+      "date": "29/07/2024",
+      "fuelRemaining": "1",
       "driving": "29/07/2024",
       "trafficConditions": "Mixta",
       "load": "Sin tráfico",
@@ -2298,7 +2298,7 @@ const jsonData = {
       "notes": "",
       "distance": "19.3",
       "time": "25",
-      "date": "08/08/2027",
+      "date": "08/08/2024",
       "fuelRemaining": "0.25",
       "driving": "Pasiva",
       "trafficConditions": "Moderado",
@@ -2312,7 +2312,7 @@ const jsonData = {
       "notes": "",
       "distance": "20.2",
       "time": "25",
-      "date": "08/08/2027",
+      "date": "08/08/2024",
       "fuelRemaining": "0.25",
       "driving": "Pasiva",
       "trafficConditions": "Moderado",
@@ -2326,7 +2326,7 @@ const jsonData = {
       "notes": "",
       "distance": "3.6",
       "time": "6",
-      "date": "08/08/2027",
+      "date": "08/08/2024",
       "fuelRemaining": "0.25",
       "driving": "Pasiva",
       "trafficConditions": "Moderado",
@@ -2340,7 +2340,7 @@ const jsonData = {
       "notes": "",
       "distance": "4.3",
       "time": "7",
-      "date": "08/08/2027",
+      "date": "08/08/2024",
       "fuelRemaining": "0.25",
       "driving": "Pasiva",
       "trafficConditions": "Moderado",
@@ -8085,8 +8085,8 @@ export const readJsonImportFile = () => {
       distance: Number.parseFloat(t.distance),
       time: Number.parseFloat(t.time),
       fuelRemaining: Number.parseFloat(t.fuelRemaining),
-      driving: drivingTypeHelper[t.driving],
-      trafficConditions: tcondHelper[t.trafficConditions]
+      driving: drivingTypeHelper[t.driving as keyof typeof drivingTypeHelper],
+      trafficConditions: tcondHelper[t.trafficConditions as keyof typeof tcondHelper]
     } as Trip)
   });
   const stats = jsonData["stats"].map((st, i) => ({
@@ -8097,7 +8097,7 @@ export const readJsonImportFile = () => {
     timesTraveled: Number.parseInt(st.timesTraveled),
     avgTime: Number.parseFloat(st.avgTime),
     avgCost: Number.parseFloat(st.avgCost),
-    avgTraffic: tcondHelper[st.avgTraffic]
+    avgTraffic: tcondHelper[st.avgTraffic as keyof typeof tcondHelper]
   } as TripStats));
   const refuels = jsonData["refuels"].map((rf, i) => {
     let rfDateSplit = rf.date.split("/").map(num => parseInt(num));

@@ -3,18 +3,13 @@ import { StyleSheet } from "react-native";
 import { ThemedText } from "@components/ThemedText";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Colors } from "@customTypes/Colors";
-import { useEffect, useState } from "react";
-import { ActivityIndicator, FAB, PaperProvider, Portal, Searchbar } from "react-native-paper";
+import { useState } from "react";
+import { FAB, PaperProvider, Portal, Searchbar } from "react-native-paper";
 import Listing from "@components/listings/Listing";
 import PlacesListingElement from "@components/places/PlaceListingElement";
 
 export default function PlacesScreen() {
-  const [isLoading, setIsLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState("");
-
-  useEffect(() => {
-    setIsLoading(false);
-  }, []);
 
   return (
     <PaperProvider>
@@ -27,8 +22,6 @@ export default function PlacesScreen() {
           value={searchQuery}
           style={{ marginBottom: 20, marginTop: 10, zIndex: 1 }}
         />
-
-        {isLoading && <ActivityIndicator size="large" color={Colors.dark.icon} />}
 
         <Portal>
           <FAB

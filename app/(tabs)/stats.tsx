@@ -4,22 +4,17 @@ import Listing, { ListingOrderByType } from "@components/listings/Listing";
 import { TripStatListingElement } from "@components/stats/TripStatListingElement";
 import { ThemedText } from "@components/ThemedText";
 import { Colors } from "@customTypes/Colors";
-import { useEffect, useState } from "react";
-import { ActivityIndicator, FAB, PaperProvider, Portal, Searchbar } from 'react-native-paper';
+import { useState } from "react";
+import { FAB, PaperProvider, Portal, Searchbar } from 'react-native-paper';
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function StatsScreen() {
-  const [isLoading, setIsLoading] = useState(true);
   const [orderByCollapsibleOpen, setOrderByCollapsibleOpen] = useState(false);
   const [orderBy, setOrderBy] = useState<ListingOrderByType>({
     key: "timesTraveled",
     direction: "desc"
   });
   const [searchQuery, setSearchQuery] = useState("");
-
-  useEffect(() => {
-    setIsLoading(false);
-  }, []);
 
   return (
     <PaperProvider>
@@ -37,8 +32,6 @@ export default function StatsScreen() {
           value={searchQuery}
           style={{ marginBottom: 20, marginTop: 10, zIndex: 1 }}
         />
-
-        {isLoading && <ActivityIndicator size="large" color={Colors.dark.icon} />}
 
         <Portal>
           <FAB.Group
