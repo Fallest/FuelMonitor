@@ -25,6 +25,7 @@ export const OTrafficConditions = {
 export type TrafficConditions = typeof OTrafficConditions[keyof typeof OTrafficConditions];
 
 export type Place = {
+  id: string;
   name: string;
   latitude?: number;
   longitude?: number;

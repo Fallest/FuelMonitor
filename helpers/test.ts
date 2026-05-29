@@ -8066,8 +8066,9 @@ const tcondHelper = {
 
 export const readJsonImportFile = () => {
 
-  const places = jsonData["places"].map(pl => ({
+  const places = jsonData["places"].map((pl, i) => ({
     ...pl,
+    id: i.toString(),
     latitude: Number.parseFloat(pl.latitude),
     longitude: Number.parseFloat(pl.longitude),
     zoom: Number.parseInt(pl.zoom)

@@ -5,6 +5,7 @@
   "version": "0.1",
   "githubUrl": "https://github.com/Fallest/FuelMonitor",
   "orientation": "portrait",
+  "main": "expo-router/entry",
   "plugins": [
     "expo-router",
     [

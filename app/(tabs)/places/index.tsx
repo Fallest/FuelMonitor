@@ -45,7 +45,7 @@ export default function PlacesScreen() {
 
 const styles = StyleSheet.create({
   areaView: {
-    padding: 20
+    padding: 20,
   },
   pageTitle: {
     padding: 20,

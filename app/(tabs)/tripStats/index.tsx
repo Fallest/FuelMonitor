@@ -111,7 +111,7 @@ const styles = StyleSheet.create({
   borderedButton: {
     borderWidth: 2,
     borderColor: Colors.dark.lighterBackground,
-    backgroundColor: Colors.dark.button.default,
+    backgroundColor: Colors.dark.lightBackground,
   },
   orderByLabel: {
     fontSize: 14,

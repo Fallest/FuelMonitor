@@ -28,7 +28,7 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="stats"
+        name="tripStats"
         options={{
           title: "Stats",
           tabBarIcon: ({ color, focused }) => (
